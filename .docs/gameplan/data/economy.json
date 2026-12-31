@@ -1,0 +1,231 @@
+{
+  "schema_version": "robot-merge/1.0",
+  "currency": {
+    "id": "CUR-01",
+    "name": "Gears",
+    "code": "GR",
+    "starting": 0,
+    "cap": 999
+  },
+  "robot_cards": {
+    "id": "CUR-02",
+    "name": "Robot Cards",
+    "spendable": false
+  },
+  "memory_fragments": {
+    "id": "COL-01",
+    "name": "Memory Fragments",
+    "spendable": false
+  },
+  "sources": {
+    "order_gr": 2,
+    "wrap_gr": {
+      "CH-01": 8,
+      "CH-02": 10,
+      "CH-03": 10,
+      "CH-04": 10,
+      "CH-05": 10,
+      "CH-06": 10,
+      "CH-07": 10,
+      "CH-08": 10,
+      "CH-09": 10,
+      "CH-10": 14
+    },
+    "golden_bolt_gr": 5,
+    "golden_bolt_actions": {
+      "CH-01": 170,
+      "CH-02": 265,
+      "CH-03": 285,
+      "CH-04": 265,
+      "CH-05": 265,
+      "CH-06": 265,
+      "CH-07": 265,
+      "CH-08": 265,
+      "CH-09": 265,
+      "CH-10": 440
+    }
+  },
+  "rooms": [
+    {
+      "id": "STA-01",
+      "name": "Memory Alcove",
+      "tiers": [
+        {
+          "tier": 1,
+          "cost": 4,
+          "after": "CH-01",
+          "effect": "Memory Screen: replay any seen Memory Fragment",
+          "art": "a neat alcove with a small curved memory screen, a stool made from a cable spool and a warm lamp"
+        },
+        {
+          "tier": 2,
+          "cost": 6,
+          "after": "CH-03",
+          "effect": "Scrap Journal: Rivet's notes for each restored zone",
+          "art": "the alcove with a scrap journal shelf, pinned notes and a glowing memory screen"
+        },
+        {
+          "tier": 3,
+          "cost": 10,
+          "after": "CH-05",
+          "effect": "Ending Selector: replay either ending from Archives after first completion",
+          "art": "a glowing memory alcove with two warm replay reels and drifting golden motes"
+        }
+      ]
+    },
+    {
+      "id": "STA-02",
+      "name": "Parts Bin",
+      "tiers": [
+        {
+          "tier": 1,
+          "cost": 6,
+          "after": "CH-02",
+          "effect": "Parts Tray +1 slot (4 total)",
+          "art": "a tidy parts corner with labelled bins, a clear tray shelf and one polished rack"
+        },
+        {
+          "tier": 2,
+          "cost": 10,
+          "after": "CH-05",
+          "effect": "Parts Tray +1 slot (5 total)",
+          "art": "a bright parts bin with two clear tray shelves, sorted gears and coil racks"
+        },
+        {
+          "tier": 3,
+          "cost": 14,
+          "after": "CH-07",
+          "effect": "Parts Tray +1 slot (6 total)",
+          "art": "a beloved parts library with three clear tray shelves, a rolling ladder and warm task lamps"
+        }
+      ]
+    },
+    {
+      "id": "STA-03",
+      "name": "Repair Bay",
+      "tiers": [
+        {
+          "tier": 1,
+          "cost": 8,
+          "after": "CH-04",
+          "effect": "Blueprint Codex: full tier names and traits visible for every chain",
+          "art": "a clean repair bay with a small lift, a blueprint board and a tidy tool wall"
+        },
+        {
+          "tier": 2,
+          "cost": 14,
+          "after": "CH-06",
+          "effect": "Robot Portraits: show portrait emotions during dialogue",
+          "art": "a cozy repair bay with robot portrait frames, soft work lamps and spare arms on racks"
+        },
+        {
+          "tier": 3,
+          "cost": 20,
+          "after": "CH-08",
+          "effect": "Robot Gallery: inspect every assembled robot card",
+          "art": "a glowing repair bay with a display shelf of friendly robot figurines, string lights and a proud workbench"
+        }
+      ]
+    },
+    {
+      "id": "STA-04",
+      "name": "Control Room",
+      "tiers": [
+        {
+          "tier": 1,
+          "cost": 10,
+          "after": "CH-03",
+          "effect": "Echo Hint upgrade: Echo Hint also highlights the next useful merge pair",
+          "art": "a compact control room with a small monitor wall, one glowing console and a swivel stool"
+        },
+        {
+          "tier": 2,
+          "cost": 18,
+          "after": "CH-07",
+          "effect": "Bench Tidy: one free chain-sort at the start of each chapter",
+          "art": "a busy control room with sorted diagnostic screens, a tidy cable rack and a curved desk"
+        },
+        {
+          "tier": 3,
+          "cost": 24,
+          "after": "CH-09",
+          "effect": "Wing Select: jump to any completed factory zone from the Workshop",
+          "art": "a master control room with a glowing map of all five factory wings and warm status lights"
+        }
+      ]
+    },
+    {
+      "id": "STA-05",
+      "name": "Test Floor",
+      "tiers": [
+        {
+          "tier": 1,
+          "cost": 10,
+          "after": "CH-06",
+          "effect": "Free Roam: replay a finished factory zone without Build Orders or rewards",
+          "art": "a cleared test floor with fresh floor markings, a neat ramp and a line of practice cones"
+        },
+        {
+          "tier": 2,
+          "cost": 18,
+          "after": "CH-08",
+          "effect": "Rivet Notes: optional narration notes on completed chapters",
+          "art": "a working test floor with a small conveyor loop, soft work lights and a bench of spare parts"
+        },
+        {
+          "tier": 3,
+          "cost": 24,
+          "after": "CH-09",
+          "effect": "Factory Gallery: view unlocked concept boards",
+          "art": "a beloved test floor with a miniature factory diorama, a little crane and glowing warm lamps"
+        }
+      ]
+    }
+  ],
+  "keepsakes": [
+    {
+      "id": "KEEP-01",
+      "name": "Rivet's First Bolt",
+      "cost": 6,
+      "after_room": "STA-01",
+      "vignette": "A tiny over-polished bolt Rivet tightened on its very first repair."
+    },
+    {
+      "id": "KEEP-02",
+      "name": "Patch's Wobbly Nail",
+      "cost": 6,
+      "after_room": "STA-02",
+      "vignette": "A slightly bent nail from Patch's first crooked, perfect catwalk."
+    },
+    {
+      "id": "KEEP-03",
+      "name": "Skylark's Wing-Nut",
+      "cost": 6,
+      "after_room": "STA-03",
+      "vignette": "A spare wing-nut Skylark keeps for luck and squeezes whenever it looks down."
+    },
+    {
+      "id": "KEEP-04",
+      "name": "Hum's Tuning Fork",
+      "cost": 6,
+      "after_room": "STA-04",
+      "vignette": "A little brass fork that still rings with the first note Hum ever remembered."
+    },
+    {
+      "id": "KEEP-05",
+      "name": "Bumper's Soft Rag",
+      "cost": 6,
+      "after_room": "STA-05",
+      "vignette": "A clean rag Bumper uses to polish friends' scratched paint when they feel low."
+    }
+  ],
+  "keepsake_rule": "Lucky Shelf opens after all five Workshop stations reach Tier 3",
+  "totals": {
+    "orders": 49,
+    "components_required": 116,
+    "baseline_gr": 200,
+    "all_golden_bolt_gr": 250,
+    "room_sink_gr": 196,
+    "keepsake_sink_gr": 30
+  }
+}

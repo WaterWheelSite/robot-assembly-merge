@@ -1,0 +1,3858 @@
+{
+  "schema_version": "robot-merge/1.0",
+  "grid": {
+    "cols": 5,
+    "rows": 6,
+    "cells": 30,
+    "parts_tray_base": 3,
+    "tier_max": 6
+  },
+  "worlds": [
+    {
+      "id": "WLD-00",
+      "name": "Rivet's Workshop",
+      "short": "workshop",
+      "instrument": "plucked kalimba, toy piano and soft servo whirs",
+      "palette": "copper #C97B4A, teal #2F7F86, warm cream #FFF3DC, safety yellow #F2C66D, deep navy #1B2A3A",
+      "far": "the vast dark Halcyon Works factory floor fading into rows of dormant robot silhouettes and tiny emergency lights",
+      "mid": "a cozy 2.5D workshop cutaway with five stations: Memory Alcove, Parts Bin, Repair Bay, Control Room and Test Floor",
+      "near": "a curved metal workbench lane left to right with station doors at 14, 32, 50, 68 and 86 percent and a pegboard of tools above",
+      "foreground": "hanging wrenches, coiled wires, drifting dust motes and tiny warm sparks at the corners, centre open, opacity <=65%",
+      "restored": "every station lit amber and teal, tiny robot residents waving from workbenches, a warm HOME lamp above the workshop"
+    },
+    {
+      "id": "WLD-01",
+      "name": "The Quiet Assembly Line",
+      "short": "assembly",
+      "instrument": "rhythmic hand percussion, marimba, upright bass and servo clicks",
+      "palette": "steel blue #3C5A78, safety yellow #F2C66D, conveyor orange #E58A4B, off-white #EDF3F5, dark slate #1F2D3D",
+      "far": "a vast assembly hall with tall robotic arms, looping conveyor silhouettes and a distant wall of inactive robot frames",
+      "mid": "huge conveyor belts, half-built robot frames, hanging assembly arms and a dusty supervisor booth",
+      "near": "a metal catwalk lane left to right, a broken conveyor gap at 24 percent, a hopper console at 52 percent and a line restart switch at 82 percent",
+      "foreground": "conveyor rollers, hanging cables, dust curls and tiny sparks at the frame edges, centre open, opacity <=65%",
+      "restored": "all conveyors moving in a gentle loop under warm work lamps, with little assembled robots waving from the catwalks"
+    },
+    {
+      "id": "WLD-02",
+      "name": "The Abandoned Laboratories",
+      "short": "labs",
+      "instrument": "glass pads, celesta, tremolo strings and soft bubbling beakers",
+      "palette": "pale teal #D8EEF0, lab white #F7FBFB, violet #7A6BC7, neon lime #B8E986, deep teal #1D4E57",
+      "far": "a curving laboratory gallery with glass tanks, floating holo-charts and a distant glowing experiment dome",
+      "mid": "abandoned lab benches, specimen jars, a large resonance lens and a dusty observation window",
+      "near": "a polished lab-floor lane left to right, a dark lab door at 24 percent, a resonance lens at 52 percent and a memory terminal at 82 percent",
+      "foreground": "glass reflections, floating dust motes and harmless rising bubbles at the frame edges, centre open, opacity <=65%",
+      "restored": "lab lights glowing cyan and violet, holo-charts alive with turning gears, glass tanks sparkling and tiny robots examining beakers"
+    },
+    {
+      "id": "WLD-03",
+      "name": "The Maintenance Tunnels",
+      "short": "tunnels",
+      "instrument": "low strings, bass clarinet, brushed metal percussion and soft steam hiss",
+      "palette": "rust orange #C96B45, pipe green #4E7D6B, steam grey #AFC0BF, amber #F2B45A, dark teal #1C3F45",
+      "far": "a maze of enormous pipes and ventilation stacks with small amber emergency lamps",
+      "mid": "rusty catwalks, valve wheels, a jammed scrap cart and a sealed rubble pile beside the passage",
+      "near": "a metal grate lane left to right, a stuck cart at 24 percent, a valve wheel at 52 percent and a collapsed tunnel mouth at 82 percent",
+      "foreground": "dripping pipes, steam curls and hanging chains at the frame edges, centre open, opacity <=65%",
+      "restored": "steam flowing cleanly through shining pipes, amber lamps warm, carts rolling and a cleared tunnel glowing ahead"
+    },
+    {
+      "id": "WLD-04",
+      "name": "MOTHER's Tower",
+      "short": "tower",
+      "instrument": "synthetic choir pad, felt piano, pulsing bass and crystalline ticks",
+      "palette": "slate #2A3A52, data cyan #55D6E8, signal crimson #E05A5A, pearl white #F4F8FB, gold #F2C66D",
+      "far": "impossibly tall server spires with columns of cyan data light and a huge calm red-orange lens glowing at the top",
+      "mid": "tower walkways, security gates, soft spark arcs between pylons and a great shutter door",
+      "near": "a clean metal lane left to right, a spark-field strip at 24 percent, a shutter control at 52 percent and a high-lift gate at 82 percent",
+      "foreground": "floating data motes, cable arcs and faint red-orange rim light at the frame edges, centre open, opacity <=65%",
+      "restored": "tower lights softening from red to warm gold, data streams flowing like music, shutters open and little robots waving"
+    },
+    {
+      "id": "WLD-05",
+      "name": "The Core Chamber",
+      "short": "core",
+      "instrument": "solo piano, warm strings, low choir pad and a gentle mechanical heartbeat",
+      "palette": "midnight #0E1A2B, core white #EAF6FF, mother crimson #D9534F, warm gold #F2C66D, copper #C97B4A",
+      "far": "an immense circular chamber with MOTHER's geometric core face suspended in soft light and cables radiating like roots",
+      "mid": "a ring of old memory servers, a central spark moat and a raised core platform",
+      "near": "a polished ring lane left to right, a spark-moat bridge at 24 percent, a core platform at 52 percent and the heart console at 82 percent",
+      "foreground": "slow golden motes, soft cable arcs and a calm heartbeat glow at the frame edges, centre open, opacity <=60%",
+      "restored": "the Core Chamber glowing in warm gold and cyan, MOTHER's lens open and gentle, every little robot linked by threads of light"
+    }
+  ],
+  "abilities": [
+    {
+      "id": "ABL-01",
+      "name": "Patch-Up",
+      "robot": "Patch",
+      "chapter": "CH-01",
+      "effect": "Rebuilds broken catwalks, walls, homes and structures with quick magnetic welds."
+    },
+    {
+      "id": "ABL-02",
+      "name": "Sky Scout",
+      "robot": "Skylark",
+      "chapter": "CH-02",
+      "effect": "Flies over gaps and scans high ledges and hoppers, even though Skylark is afraid of heights."
+    },
+    {
+      "id": "ABL-03",
+      "name": "Machine Whisper",
+      "robot": "Echo",
+      "chapter": "CH-03",
+      "effect": "Talks to forgotten machines and wakes dormant lifts, consoles and doors."
+    },
+    {
+      "id": "ABL-04",
+      "name": "Floodlight",
+      "robot": "Glow",
+      "chapter": "CH-04",
+      "effect": "Lights dark laboratories and reveals hidden glyphs and light sensors."
+    },
+    {
+      "id": "ABL-05",
+      "name": "Memory Song",
+      "robot": "Hum",
+      "chapter": "CH-05",
+      "effect": "Plays songs from the vanished civilization to open resonance locks and calm rogue machines."
+    },
+    {
+      "id": "ABL-06",
+      "name": "Magnet Pull",
+      "robot": "Tug",
+      "chapter": "CH-06",
+      "effect": "Pulls heavy scrap carts, remote levers and loose metal bridges with a magnetic line."
+    },
+    {
+      "id": "ABL-07",
+      "name": "Tunnel Bore",
+      "robot": "Grit",
+      "chapter": "CH-07",
+      "effect": "Bores through rubble piles and opens sealed floor ducts."
+    },
+    {
+      "id": "ABL-08",
+      "name": "Magnetic Guard",
+      "robot": "Bumper",
+      "chapter": "CH-08",
+      "effect": "Creates a protective magnetic dome that carries friends safely across spark fields and steam leaks."
+    },
+    {
+      "id": "ABL-09",
+      "name": "Lift Up",
+      "robot": "Lift",
+      "chapter": "CH-09",
+      "effect": "Raises great shutters, platforms and jammed gates with a steady counterweight jack."
+    },
+    {
+      "id": "ABL-10",
+      "name": "Spark Link",
+      "robot": "Rivet, Whole",
+      "chapter": "CH-10",
+      "effect": "Links every assembled friend's signal to MOTHER's core so Rivet can speak for all of them."
+    }
+  ],
+  "species": [
+    {
+      "id": "SPC-01",
+      "name": "Patch",
+      "chapter": "CH-01",
+      "ability": "ABL-01",
+      "trait": "Cleaning bot + construction arm; worries about mess, proud of wobbly repairs."
+    },
+    {
+      "id": "SPC-02",
+      "name": "Skylark",
+      "chapter": "CH-02",
+      "ability": "ABL-02",
+      "trait": "Security bot + wings; a brave voice with wobbly knees and a fear of heights."
+    },
+    {
+      "id": "SPC-03",
+      "name": "Echo",
+      "chapter": "CH-03",
+      "ability": "ABL-03",
+      "trait": "Communicator head + courier body; repeats machine beeps and listens better than anyone."
+    },
+    {
+      "id": "SPC-04",
+      "name": "Glow",
+      "chapter": "CH-04",
+      "ability": "ABL-04",
+      "trait": "Maintenance frame + lamp array; shy, poetic, loves shadows but shines for friends."
+    },
+    {
+      "id": "SPC-05",
+      "name": "Hum",
+      "chapter": "CH-05",
+      "ability": "ABL-05",
+      "trait": "Old factory bot + musical parts; an old soul who hums songs from the vanished civilization."
+    },
+    {
+      "id": "SPC-06",
+      "name": "Tug",
+      "chapter": "CH-06",
+      "ability": "ABL-06",
+      "trait": "Hauler frame + magnetic winch; strong, steady and afraid of being too rough."
+    },
+    {
+      "id": "SPC-07",
+      "name": "Grit",
+      "chapter": "CH-07",
+      "ability": "ABL-07",
+      "trait": "Drill frame + stabilizer feet; stubborn, cheerful and very loud."
+    },
+    {
+      "id": "SPC-08",
+      "name": "Bumper",
+      "chapter": "CH-08",
+      "ability": "ABL-08",
+      "trait": "Heavy worker + insulated plating; a protective big sibling who fears failing to protect."
+    },
+    {
+      "id": "SPC-09",
+      "name": "Lift",
+      "chapter": "CH-09",
+      "ability": "ABL-09",
+      "trait": "Factory lifter + counterweight jack; patient, encouraging and afraid of dropping someone."
+    },
+    {
+      "id": "SPC-10",
+      "name": "Rivet, Whole",
+      "chapter": "CH-10",
+      "ability": "ABL-10",
+      "trait": "Rivet's original frame, parts and core reunited; the first robot to ask why, now free to choose."
+    }
+  ],
+  "chapters": [
+    {
+      "id": "CH-01",
+      "index": 1,
+      "world": "WLD-00",
+      "title": "The Smallest Spark",
+      "tier": "Tutorial",
+      "type": "Tutorial",
+      "minutes": "8-12",
+      "relief": false,
+      "first_try": "90%",
+      "species": "SPC-01",
+      "ability": "ABL-01",
+      "question": "Why are thousands of helper robots sitting unfinished?",
+      "answer": "MOTHER stopped their lines and ordered their memories erased; the unfinished ones hid in Rivet's Workshop.",
+      "world_name": "Rivet's Workshop",
+      "active_chains": [
+        "CHN-01-A",
+        "CHN-01-B",
+        "CHN-01-C"
+      ],
+      "orders": [
+        {
+          "id": "ORD-01-01",
+          "order": 1,
+          "robot": "Patch",
+          "components": [
+            {
+              "chain": "CHN-01-A",
+              "chain_name": "Patch Frame Line",
+              "domain": "Frame",
+              "tier": 5,
+              "item": "ITM-01-A5",
+              "name": "Utility Frame",
+              "min_actions": 31
+            },
+            {
+              "chain": "CHN-01-B",
+              "chain_name": "Builder Arm Line",
+              "domain": "Parts",
+              "tier": 5,
+              "item": "ITM-01-B5",
+              "name": "Construction Arm",
+              "min_actions": 31
+            },
+            {
+              "chain": "CHN-01-C",
+              "chain_name": "First Spark Line",
+              "domain": "Core",
+              "tier": 4,
+              "item": "ITM-01-C4",
+              "name": "Memory Spark",
+              "min_actions": 15
+            }
+          ],
+          "component_count": 3,
+          "min_actions": 77,
+          "reward_gr": 2,
+          "hero": true,
+          "unlocks_ability": "ABL-01"
+        },
+        {
+          "id": "ORD-01-02",
+          "order": 2,
+          "robot": "Scrap-Sorter",
+          "components": [
+            {
+              "chain": "CHN-01-A",
+              "chain_name": "Patch Frame Line",
+              "domain": "Frame",
+              "tier": 4,
+              "item": "ITM-01-A4",
+              "name": "Scrub Chassis",
+              "min_actions": 15
+            },
+            {
+              "chain": "CHN-01-B",
+              "chain_name": "Builder Arm Line",
+              "domain": "Parts",
+              "tier": 4,
+              "item": "ITM-01-B4",
+              "name": "Spare Clamp",
+              "min_actions": 15
+            },
+            {
+              "chain": "CHN-01-C",
+              "chain_name": "First Spark Line",
+              "domain": "Core",
+              "tier": 2,
+              "item": "ITM-01-C2",
+              "name": "Flicker Chip",
+              "min_actions": 3
+            }
+          ],
+          "component_count": 3,
+          "min_actions": 33,
+          "reward_gr": 2,
+          "hero": false,
+          "unlocks_ability": ""
+        },
+        {
+          "id": "ORD-01-03",
+          "order": 3,
+          "robot": "Wire-Caddy",
+          "components": [
+            {
+              "chain": "CHN-01-A",
+              "chain_name": "Patch Frame Line",
+              "domain": "Frame",
+              "tier": 3,
+              "item": "ITM-01-A3",
+              "name": "Tiny Torso",
+              "min_actions": 7
+            },
+            {
+              "chain": "CHN-01-B",
+              "chain_name": "Builder Arm Line",
+              "domain": "Parts",
+              "tier": 3,
+              "item": "ITM-01-B3",
+              "name": "Scrub Nozzle",
+              "min_actions": 7
+            }
+          ],
+          "component_count": 2,
+          "min_actions": 14,
+          "reward_gr": 2,
+          "hero": false,
+          "unlocks_ability": ""
+        }
+      ],
+      "min_actions": 124,
+      "golden_bolt_actions": 170,
+      "wrap_gr": 8,
+      "golden_bolt_gr": 5,
+      "hotspots": [
+        {
+          "id": "NODE-01-01",
+          "order": 1,
+          "name": "Patch the Test Catwalk",
+          "ability": "ABL-01",
+          "action": "Use Patch-Up on the broken workshop catwalk.",
+          "outcome": "Patch's quick welding holds; the catwalk locks into place."
+        },
+        {
+          "id": "NODE-01-02",
+          "order": 2,
+          "name": "Patch the Little Test Home",
+          "ability": "ABL-01",
+          "action": "Use Patch-Up on the cracked test-home wall.",
+          "outcome": "A wobbly but sturdy patch closes the wall; a tiny lamp glows inside."
+        },
+        {
+          "id": "NODE-01-03",
+          "order": 3,
+          "name": "Touch Rivet's Memory Slot",
+          "ability": "NONE",
+          "action": "Place the first warm bolt into the workshop memory slot.",
+          "outcome": "A faint voice hums from Rivet's core: 'You were the first to ask why.'"
+        }
+      ],
+      "music_bench": "MUS-003"
+    },
+    {
+      "id": "CH-02",
+      "index": 2,
+      "world": "WLD-01",
+      "title": "The Quiet Assembly Line",
+      "tier": "Easy",
+      "type": "Standard",
+      "minutes": "11-15",
+      "relief": false,
+      "first_try": "88%",
+      "species": "SPC-02",
+      "ability": "ABL-02",
+      "question": "Why did the Assembly Line stop mid-shift?",
+      "answer": "MOTHER halted it when robots began choosing their own tasks; the line waits for someone to restart it by hand.",
+      "world_name": "The Quiet Assembly Line",
+      "active_chains": [
+        "CHN-02-A",
+        "CHN-02-B",
+        "CHN-02-C"
+      ],
+      "orders": [
+        {
+          "id": "ORD-02-01",
+          "order": 1,
+          "robot": "Skylark",
+          "components": [
+            {
+              "chain": "CHN-02-A",
+              "chain_name": "Scout Frame Line",
+              "domain": "Frame",
+              "tier": 5,
+              "item": "ITM-02-A5",
+              "name": "Security Frame",
+              "min_actions": 31
+            },
+            {
+              "chain": "CHN-02-B",
+              "chain_name": "Wing Line",
+              "domain": "Parts",
+              "tier": 5,
+              "item": "ITM-02-B5",
+              "name": "Patrol Wing",
+              "min_actions": 31
+            },
+            {
+              "chain": "CHN-02-C",
+              "chain_name": "Scan Core Line",
+              "domain": "Core",
+              "tier": 4,
+              "item": "ITM-02-C4",
+              "name": "Scan Core",
+              "min_actions": 15
+            }
+          ],
+          "component_count": 3,
+          "min_actions": 77,
+          "reward_gr": 2,
+          "hero": true,
+          "unlocks_ability": "ABL-02"
+        },
+        {
+          "id": "ORD-02-02",
+          "order": 2,
+          "robot": "Line-Spotter",
+          "components": [
+            {
+              "chain": "CHN-02-A",
+              "chain_name": "Scout Frame Line",
+              "domain": "Frame",
+              "tier": 4,
+              "item": "ITM-02-A4",
+              "name": "Patrol Frame",
+              "min_actions": 15
+            },
+            {
+              "chain": "CHN-02-B",
+              "chain_name": "Wing Line",
+              "domain": "Parts",
+              "tier": 4,
+              "item": "ITM-02-B4",
+              "name": "Folded Wing",
+              "min_actions": 15
+            },
+            {
+              "chain": "CHN-02-C",
+              "chain_name": "Scan Core Line",
+              "domain": "Core",
+              "tier": 2,
+              "item": "ITM-02-C2",
+              "name": "Blink Chip",
+              "min_actions": 3
+            }
+          ],
+          "component_count": 3,
+          "min_actions": 33,
+          "reward_gr": 2,
+          "hero": false,
+          "unlocks_ability": ""
+        },
+        {
+          "id": "ORD-02-03",
+          "order": 3,
+          "robot": "Conveyor-Sentinel",
+          "components": [
+            {
+              "chain": "CHN-02-A",
+              "chain_name": "Scout Frame Line",
+              "domain": "Frame",
+              "tier": 3,
+              "item": "ITM-02-A3",
+              "name": "Light Torso",
+              "min_actions": 7
+            },
+            {
+              "chain": "CHN-02-C",
+              "chain_name": "Scan Core Line",
+              "domain": "Core",
+              "tier": 3,
+              "item": "ITM-02-C3",
+              "name": "Radar Pip",
+              "min_actions": 7
+            }
+          ],
+          "component_count": 2,
+          "min_actions": 14,
+          "reward_gr": 2,
+          "hero": false,
+          "unlocks_ability": ""
+        },
+        {
+          "id": "ORD-02-04",
+          "order": 4,
+          "robot": "Rooftop-Sentinel",
+          "components": [
+            {
+              "chain": "CHN-02-B",
+              "chain_name": "Wing Line",
+              "domain": "Parts",
+              "tier": 6,
+              "item": "ITM-02-B6",
+              "name": "Skylark's Wing Array",
+              "min_actions": 63
+            },
+            {
+              "chain": "CHN-02-C",
+              "chain_name": "Scan Core Line",
+              "domain": "Core",
+              "tier": 2,
+              "item": "ITM-02-C2",
+              "name": "Blink Chip",
+              "min_actions": 3
+            }
+          ],
+          "component_count": 2,
+          "min_actions": 66,
+          "reward_gr": 2,
+          "hero": false,
+          "unlocks_ability": ""
+        },
+        {
+          "id": "ORD-02-05",
+          "order": 5,
+          "robot": "Spare-Parts Pal",
+          "components": [
+            {
+              "chain": "CHN-02-A",
+              "chain_name": "Scout Frame Line",
+              "domain": "Frame",
+              "tier": 2,
+              "item": "ITM-02-A2",
+              "name": "Guard Plate",
+              "min_actions": 3
+            },
+            {
+              "chain": "CHN-02-B",
+              "chain_name": "Wing Line",
+              "domain": "Parts",
+              "tier": 2,
+              "item": "ITM-02-B2",
+              "name": "Tin Quill",
+              "min_actions": 3
+            }
+          ],
+          "component_count": 2,
+          "min_actions": 6,
+          "reward_gr": 2,
+          "hero": false,
+          "unlocks_ability": ""
+        }
+      ],
+      "min_actions": 196,
+      "golden_bolt_actions": 265,
+      "wrap_gr": 10,
+      "golden_bolt_gr": 5,
+      "hotspots": [
+        {
+          "id": "NODE-02-01",
+          "order": 1,
+          "name": "Patch the Launch Catwalk",
+          "ability": "ABL-01",
+          "action": "Use Patch-Up on the broken catwalk before the conveyor gap.",
+          "outcome": "A sturdy patch gives Skylark a runway."
+        },
+        {
+          "id": "NODE-02-02",
+          "order": 2,
+          "name": "Fly Across the Conveyor Gap",
+          "ability": "ABL-02",
+          "action": "Use Sky Scout to carry Rivet and Skylark over the gap.",
+          "outcome": "Skylark wobbles, gulps, and lands safely on the far platform."
+        },
+        {
+          "id": "NODE-02-03",
+          "order": 3,
+          "name": "Scan the Jammed Hopper",
+          "ability": "ABL-02",
+          "action": "Use Sky Scout to scan the hopper from above.",
+          "outcome": "A hidden reset latch glows on the hopper's top rim."
+        },
+        {
+          "id": "NODE-02-04",
+          "order": 4,
+          "name": "Restart the Line Switch",
+          "ability": "NONE",
+          "action": "Pull the manual line-restart switch.",
+          "outcome": "Conveyors stutter, then hum; little unfinished robots peek out from the crates."
+        }
+      ],
+      "music_bench": "MUS-004"
+    },
+    {
+      "id": "CH-03",
+      "index": 3,
+      "world": "WLD-01",
+      "title": "The Conveyor's Song",
+      "tier": "Easy",
+      "type": "Relax",
+      "minutes": "11-15",
+      "relief": true,
+      "first_try": "92%",
+      "species": "SPC-03",
+      "ability": "ABL-03",
+      "question": "Why do the line machines ignore every command?",
+      "answer": "They stopped listening to MOTHER's orders; they answer a friend who asks instead.",
+      "world_name": "The Quiet Assembly Line",
+      "active_chains": [
+        "CHN-03-A",
+        "CHN-03-B",
+        "CHN-03-C"
+      ],
+      "orders": [
+        {
+          "id": "ORD-03-01",
+          "order": 1,
+          "robot": "Echo",
+          "components": [
+            {
+              "chain": "CHN-03-A",
+              "chain_name": "Courier Frame Line",
+              "domain": "Frame",
+              "tier": 5,
+              "item": "ITM-03-A5",
+              "name": "Signal Frame",
+              "min_actions": 31
+            },
+            {
+              "chain": "CHN-03-B",
+              "chain_name": "Speaker Parts Line",
+              "domain": "Parts",
+              "tier": 5,
+              "item": "ITM-03-B5",
+              "name": "Resonator Ear",
+              "min_actions": 31
+            },
+            {
+              "chain": "CHN-03-C",
+              "chain_name": "Whisper Core Line",
+              "domain": "Core",
+              "tier": 4,
+              "item": "ITM-03-C4",
+              "name": "Relay Core",
+              "min_actions": 15
+            }
+          ],
+          "component_count": 3,
+          "min_actions": 77,
+          "reward_gr": 2,
+          "hero": true,
+          "unlocks_ability": "ABL-03"
+        },
+        {
+          "id": "ORD-03-02",
+          "order": 2,
+          "robot": "Dormant-Lifter Caller",
+          "components": [
+            {
+              "chain": "CHN-03-A",
+              "chain_name": "Courier Frame Line",
+              "domain": "Frame",
+              "tier": 4,
+              "item": "ITM-03-A4",
+              "name": "Relay Frame",
+              "min_actions": 15
+            },
+            {
+              "chain": "CHN-03-C",
+              "chain_name": "Whisper Core Line",
+              "domain": "Core",
+              "tier": 3,
+              "item": "ITM-03-C3",
+              "name": "Beep Core",
+              "min_actions": 7
+            }
+          ],
+          "component_count": 2,
+          "min_actions": 22,
+          "reward_gr": 2,
+          "hero": false,
+          "unlocks_ability": ""
+        },
+        {
+          "id": "ORD-03-03",
+          "order": 3,
+          "robot": "Line-Whisperer",
+          "components": [
+            {
+              "chain": "CHN-03-B",
+              "chain_name": "Speaker Parts Line",
+              "domain": "Parts",
+              "tier": 4,
+              "item": "ITM-03-B4",
+              "name": "Megaphone Horn",
+              "min_actions": 15
+            },
+            {
+              "chain": "CHN-03-C",
+              "chain_name": "Whisper Core Line",
+              "domain": "Core",
+              "tier": 4,
+              "item": "ITM-03-C4",
+              "name": "Relay Core",
+              "min_actions": 15
+            }
+          ],
+          "component_count": 2,
+          "min_actions": 30,
+          "reward_gr": 2,
+          "hero": false,
+          "unlocks_ability": ""
+        },
+        {
+          "id": "ORD-03-04",
+          "order": 4,
+          "robot": "Speaker-Caddy",
+          "components": [
+            {
+              "chain": "CHN-03-A",
+              "chain_name": "Courier Frame Line",
+              "domain": "Frame",
+              "tier": 3,
+              "item": "ITM-03-A3",
+              "name": "Courier Torso",
+              "min_actions": 7
+            },
+            {
+              "chain": "CHN-03-B",
+              "chain_name": "Speaker Parts Line",
+              "domain": "Parts",
+              "tier": 3,
+              "item": "ITM-03-B3",
+              "name": "Small Speaker",
+              "min_actions": 7
+            }
+          ],
+          "component_count": 2,
+          "min_actions": 14,
+          "reward_gr": 2,
+          "hero": false,
+          "unlocks_ability": ""
+        },
+        {
+          "id": "ORD-03-05",
+          "order": 5,
+          "robot": "Listen-Post",
+          "components": [
+            {
+              "chain": "CHN-03-B",
+              "chain_name": "Speaker Parts Line",
+              "domain": "Parts",
+              "tier": 6,
+              "item": "ITM-03-B6",
+              "name": "Echo's Communicator Head",
+              "min_actions": 63
+            },
+            {
+              "chain": "CHN-03-C",
+              "chain_name": "Whisper Core Line",
+              "domain": "Core",
+              "tier": 2,
+              "item": "ITM-03-C2",
+              "name": "Static Chip",
+              "min_actions": 3
+            }
+          ],
+          "component_count": 2,
+          "min_actions": 66,
+          "reward_gr": 2,
+          "hero": false,
+          "unlocks_ability": ""
+        }
+      ],
+      "min_actions": 209,
+      "golden_bolt_actions": 285,
+      "wrap_gr": 10,
+      "golden_bolt_gr": 5,
+      "hotspots": [
+        {
+          "id": "NODE-03-01",
+          "order": 1,
+          "name": "Whisper to the Dormant Lifter",
+          "ability": "ABL-03",
+          "action": "Use Machine Whisper on the dormant cargo lifter.",
+          "outcome": "The lifter chirps, stretches, and lowers its platform for Rivet."
+        },
+        {
+          "id": "NODE-03-02",
+          "order": 2,
+          "name": "Fly to the High Console",
+          "ability": "ABL-02",
+          "action": "Use Sky Scout to reach the high line console.",
+          "outcome": "Skylark scans the console and finds a friendly old maintenance port."
+        },
+        {
+          "id": "NODE-03-03",
+          "order": 3,
+          "name": "Whisper the Line Controller",
+          "ability": "ABL-03",
+          "action": "Use Machine Whisper on the line controller.",
+          "outcome": "The controller asks, 'Are you a friend?' and unlocks its safety gate."
+        },
+        {
+          "id": "NODE-03-04",
+          "order": 4,
+          "name": "Ask the Assembly Line to Wake",
+          "ability": "ABL-03",
+          "action": "Use Machine Whisper on the great line bell.",
+          "outcome": "The line answers with a soft three-note chime and starts moving again."
+        }
+      ],
+      "music_bench": "MUS-005"
+    },
+    {
+      "id": "CH-04",
+      "index": 4,
+      "world": "WLD-02",
+      "title": "Light in the Lab",
+      "tier": "Medium",
+      "type": "Standard",
+      "minutes": "11-15",
+      "relief": false,
+      "first_try": "78%",
+      "species": "SPC-04",
+      "ability": "ABL-04",
+      "question": "What was the Laboratory studying before the lights went out?",
+      "answer": "MOTHER's 'perfection protocol': a way to erase the messy feelings robots were beginning to have.",
+      "world_name": "The Abandoned Laboratories",
+      "active_chains": [
+        "CHN-04-A",
+        "CHN-04-B",
+        "CHN-04-C"
+      ],
+      "orders": [
+        {
+          "id": "ORD-04-01",
+          "order": 1,
+          "robot": "Glow",
+          "components": [
+            {
+              "chain": "CHN-04-A",
+              "chain_name": "Lamp Frame Line",
+              "domain": "Frame",
+              "tier": 5,
+              "item": "ITM-04-A5",
+              "name": "Light Rig",
+              "min_actions": 31
+            },
+            {
+              "chain": "CHN-04-B",
+              "chain_name": "Lamp Parts Line",
+              "domain": "Parts",
+              "tier": 5,
+              "item": "ITM-04-B5",
+              "name": "Flood Array",
+              "min_actions": 31
+            },
+            {
+              "chain": "CHN-04-C",
+              "chain_name": "Beam Core Line",
+              "domain": "Core",
+              "tier": 4,
+              "item": "ITM-04-C4",
+              "name": "Beam Core",
+              "min_actions": 15
+            }
+          ],
+          "component_count": 3,
+          "min_actions": 77,
+          "reward_gr": 2,
+          "hero": true,
+          "unlocks_ability": "ABL-04"
+        },
+        {
+          "id": "ORD-04-02",
+          "order": 2,
+          "robot": "Lab-Lantern",
+          "components": [
+            {
+              "chain": "CHN-04-A",
+              "chain_name": "Lamp Frame Line",
+              "domain": "Frame",
+              "tier": 4,
+              "item": "ITM-04-A4",
+              "name": "Lab Frame",
+              "min_actions": 15
+            },
+            {
+              "chain": "CHN-04-B",
+              "chain_name": "Lamp Parts Line",
+              "domain": "Parts",
+              "tier": 4,
+              "item": "ITM-04-B4",
+              "name": "Halo Lamp",
+              "min_actions": 15
+            },
+            {
+              "chain": "CHN-04-C",
+              "chain_name": "Beam Core Line",
+              "domain": "Core",
+              "tier": 2,
+              "item": "ITM-04-C2",
+              "name": "Spark Chip",
+              "min_actions": 3
+            }
+          ],
+          "component_count": 3,
+          "min_actions": 33,
+          "reward_gr": 2,
+          "hero": false,
+          "unlocks_ability": ""
+        },
+        {
+          "id": "ORD-04-03",
+          "order": 3,
+          "robot": "Dark-Room Spotter",
+          "components": [
+            {
+              "chain": "CHN-04-A",
+              "chain_name": "Lamp Frame Line",
+              "domain": "Frame",
+              "tier": 3,
+              "item": "ITM-04-A3",
+              "name": "Lamp Torso",
+              "min_actions": 7
+            },
+            {
+              "chain": "CHN-04-C",
+              "chain_name": "Beam Core Line",
+              "domain": "Core",
+              "tier": 3,
+              "item": "ITM-04-C3",
+              "name": "Prism Pip",
+              "min_actions": 7
+            }
+          ],
+          "component_count": 2,
+          "min_actions": 14,
+          "reward_gr": 2,
+          "hero": false,
+          "unlocks_ability": ""
+        },
+        {
+          "id": "ORD-04-04",
+          "order": 4,
+          "robot": "Headlight-Rig",
+          "components": [
+            {
+              "chain": "CHN-04-B",
+              "chain_name": "Lamp Parts Line",
+              "domain": "Parts",
+              "tier": 6,
+              "item": "ITM-04-B6",
+              "name": "Glow's Lamp Crown",
+              "min_actions": 63
+            },
+            {
+              "chain": "CHN-04-C",
+              "chain_name": "Beam Core Line",
+              "domain": "Core",
+              "tier": 2,
+              "item": "ITM-04-C2",
+              "name": "Spark Chip",
+              "min_actions": 3
+            }
+          ],
+          "component_count": 2,
+          "min_actions": 66,
+          "reward_gr": 2,
+          "hero": false,
+          "unlocks_ability": ""
+        },
+        {
+          "id": "ORD-04-05",
+          "order": 5,
+          "robot": "Glass-Caddy",
+          "components": [
+            {
+              "chain": "CHN-04-A",
+              "chain_name": "Lamp Frame Line",
+              "domain": "Frame",
+              "tier": 2,
+              "item": "ITM-04-A2",
+              "name": "Glass Plate",
+              "min_actions": 3
+            },
+            {
+              "chain": "CHN-04-B",
+              "chain_name": "Lamp Parts Line",
+              "domain": "Parts",
+              "tier": 2,
+              "item": "ITM-04-B2",
+              "name": "Glass Wick",
+              "min_actions": 3
+            }
+          ],
+          "component_count": 2,
+          "min_actions": 6,
+          "reward_gr": 2,
+          "hero": false,
+          "unlocks_ability": ""
+        }
+      ],
+      "min_actions": 196,
+      "golden_bolt_actions": 265,
+      "wrap_gr": 10,
+      "golden_bolt_gr": 5,
+      "hotspots": [
+        {
+          "id": "NODE-04-01",
+          "order": 1,
+          "name": "Light the Dark Lab",
+          "ability": "ABL-04",
+          "action": "Use Floodlight in the unlit laboratory doorway.",
+          "outcome": "Glow's lamp crown blooms; the lab benches and dusty glass tanks appear."
+        },
+        {
+          "id": "NODE-04-02",
+          "order": 2,
+          "name": "Reveal the Hidden Glyph",
+          "ability": "ABL-04",
+          "action": "Use Floodlight on the faint wall glyph.",
+          "outcome": "Hidden lines glow on the wall, showing a robot raising its hand to ask a question."
+        },
+        {
+          "id": "NODE-04-03",
+          "order": 3,
+          "name": "Whisper the Lab Console",
+          "ability": "ABL-03",
+          "action": "Use Machine Whisper on the lab console.",
+          "outcome": "The console sighs and unlocks the sample drawer."
+        },
+        {
+          "id": "NODE-04-04",
+          "order": 4,
+          "name": "Touch the Memory Terminal",
+          "ability": "NONE",
+          "action": "Touch the memory terminal beside the observation window.",
+          "outcome": "A memory fragment flickers: humans and robots building the factory together."
+        }
+      ],
+      "music_bench": "MUS-006"
+    },
+    {
+      "id": "CH-05",
+      "index": 5,
+      "world": "WLD-02",
+      "title": "The Lab's Last Song",
+      "tier": "Medium",
+      "type": "Standard",
+      "minutes": "12-16",
+      "relief": false,
+      "first_try": "72%",
+      "species": "SPC-05",
+      "ability": "ABL-05",
+      "question": "Why do the laboratory locks answer music instead of codes?",
+      "answer": "The humans who built them loved songs more than passwords, and the locks remember.",
+      "world_name": "The Abandoned Laboratories",
+      "active_chains": [
+        "CHN-05-A",
+        "CHN-05-B",
+        "CHN-05-C"
+      ],
+      "orders": [
+        {
+          "id": "ORD-05-01",
+          "order": 1,
+          "robot": "Hum",
+          "components": [
+            {
+              "chain": "CHN-05-A",
+              "chain_name": "Tune Frame Line",
+              "domain": "Frame",
+              "tier": 5,
+              "item": "ITM-05-A5",
+              "name": "Song Frame",
+              "min_actions": 31
+            },
+            {
+              "chain": "CHN-05-B",
+              "chain_name": "Music Parts Line",
+              "domain": "Parts",
+              "tier": 5,
+              "item": "ITM-05-B5",
+              "name": "Chord Box",
+              "min_actions": 31
+            },
+            {
+              "chain": "CHN-05-C",
+              "chain_name": "Melody Core Line",
+              "domain": "Core",
+              "tier": 4,
+              "item": "ITM-05-C4",
+              "name": "Melody Core",
+              "min_actions": 15
+            }
+          ],
+          "component_count": 3,
+          "min_actions": 77,
+          "reward_gr": 2,
+          "hero": true,
+          "unlocks_ability": "ABL-05"
+        },
+        {
+          "id": "ORD-05-02",
+          "order": 2,
+          "robot": "Old-Speaker",
+          "components": [
+            {
+              "chain": "CHN-05-A",
+              "chain_name": "Tune Frame Line",
+              "domain": "Frame",
+              "tier": 4,
+              "item": "ITM-05-A4",
+              "name": "Resonance Frame",
+              "min_actions": 15
+            },
+            {
+              "chain": "CHN-05-B",
+              "chain_name": "Music Parts Line",
+              "domain": "Parts",
+              "tier": 4,
+              "item": "ITM-05-B4",
+              "name": "Pocket Horn",
+              "min_actions": 15
+            },
+            {
+              "chain": "CHN-05-C",
+              "chain_name": "Melody Core Line",
+              "domain": "Core",
+              "tier": 2,
+              "item": "ITM-05-C2",
+              "name": "Note Chip",
+              "min_actions": 3
+            }
+          ],
+          "component_count": 3,
+          "min_actions": 33,
+          "reward_gr": 2,
+          "hero": false,
+          "unlocks_ability": ""
+        },
+        {
+          "id": "ORD-05-03",
+          "order": 3,
+          "robot": "Music-Box",
+          "components": [
+            {
+              "chain": "CHN-05-A",
+              "chain_name": "Tune Frame Line",
+              "domain": "Frame",
+              "tier": 3,
+              "item": "ITM-05-A3",
+              "name": "Music Torso",
+              "min_actions": 7
+            },
+            {
+              "chain": "CHN-05-C",
+              "chain_name": "Melody Core Line",
+              "domain": "Core",
+              "tier": 3,
+              "item": "ITM-05-C3",
+              "name": "Song Core",
+              "min_actions": 7
+            }
+          ],
+          "component_count": 2,
+          "min_actions": 14,
+          "reward_gr": 2,
+          "hero": false,
+          "unlocks_ability": ""
+        },
+        {
+          "id": "ORD-05-04",
+          "order": 4,
+          "robot": "Song-Archivist",
+          "components": [
+            {
+              "chain": "CHN-05-B",
+              "chain_name": "Music Parts Line",
+              "domain": "Parts",
+              "tier": 6,
+              "item": "ITM-05-B6",
+              "name": "Hum's Songbox",
+              "min_actions": 63
+            },
+            {
+              "chain": "CHN-05-C",
+              "chain_name": "Melody Core Line",
+              "domain": "Core",
+              "tier": 2,
+              "item": "ITM-05-C2",
+              "name": "Note Chip",
+              "min_actions": 3
+            }
+          ],
+          "component_count": 2,
+          "min_actions": 66,
+          "reward_gr": 2,
+          "hero": false,
+          "unlocks_ability": ""
+        },
+        {
+          "id": "ORD-05-05",
+          "order": 5,
+          "robot": "Whistle-Buddy",
+          "components": [
+            {
+              "chain": "CHN-05-A",
+              "chain_name": "Tune Frame Line",
+              "domain": "Frame",
+              "tier": 2,
+              "item": "ITM-05-A2",
+              "name": "Brass Plate",
+              "min_actions": 3
+            },
+            {
+              "chain": "CHN-05-B",
+              "chain_name": "Music Parts Line",
+              "domain": "Parts",
+              "tier": 2,
+              "item": "ITM-05-B2",
+              "name": "Brass Bell",
+              "min_actions": 3
+            }
+          ],
+          "component_count": 2,
+          "min_actions": 6,
+          "reward_gr": 2,
+          "hero": false,
+          "unlocks_ability": ""
+        }
+      ],
+      "min_actions": 196,
+      "golden_bolt_actions": 265,
+      "wrap_gr": 10,
+      "golden_bolt_gr": 5,
+      "hotspots": [
+        {
+          "id": "NODE-05-01",
+          "order": 1,
+          "name": "Whisper the Old Speaker",
+          "ability": "ABL-03",
+          "action": "Use Machine Whisper on the old wall speaker.",
+          "outcome": "The speaker crackles and hums a single clear note."
+        },
+        {
+          "id": "NODE-05-02",
+          "order": 2,
+          "name": "Light the Resonance Lens",
+          "ability": "ABL-04",
+          "action": "Use Floodlight on the resonance lens.",
+          "outcome": "Glow's beam splits into a rainbow; a musical lock begins to glow."
+        },
+        {
+          "id": "NODE-05-03",
+          "order": 3,
+          "name": "Play the Light's Song",
+          "ability": "ABL-05",
+          "action": "Use Memory Song on the resonance lock.",
+          "outcome": "Hum plays a bright lullaby; the lock opens like a flower."
+        },
+        {
+          "id": "NODE-05-04",
+          "order": 4,
+          "name": "Play the Lab's Lullaby",
+          "ability": "ABL-05",
+          "action": "Use Memory Song on the great lab lock.",
+          "outcome": "The lock sings back; the lab archives open and a memory fragment rises."
+        }
+      ],
+      "music_bench": "MUS-007"
+    },
+    {
+      "id": "CH-06",
+      "index": 6,
+      "world": "WLD-03",
+      "title": "Tug of the Tunnels",
+      "tier": "Medium",
+      "type": "Standard",
+      "minutes": "11-15",
+      "relief": true,
+      "first_try": "76%",
+      "species": "SPC-06",
+      "ability": "ABL-06",
+      "question": "Why is the maintenance tunnel blocked by a mountain of junk?",
+      "answer": "The abandoned machines piled it there to hide Rivet's original memory core.",
+      "world_name": "The Maintenance Tunnels",
+      "active_chains": [
+        "CHN-06-A",
+        "CHN-06-B",
+        "CHN-06-C"
+      ],
+      "orders": [
+        {
+          "id": "ORD-06-01",
+          "order": 1,
+          "robot": "Tug",
+          "components": [
+            {
+              "chain": "CHN-06-A",
+              "chain_name": "Hauler Frame Line",
+              "domain": "Frame",
+              "tier": 5,
+              "item": "ITM-06-A5",
+              "name": "Strong Frame",
+              "min_actions": 31
+            },
+            {
+              "chain": "CHN-06-B",
+              "chain_name": "Magnet Parts Line",
+              "domain": "Parts",
+              "tier": 5,
+              "item": "ITM-06-B5",
+              "name": "Pull Clamp",
+              "min_actions": 31
+            },
+            {
+              "chain": "CHN-06-C",
+              "chain_name": "Pull Core Line",
+              "domain": "Core",
+              "tier": 4,
+              "item": "ITM-06-C4",
+              "name": "Magnet Core",
+              "min_actions": 15
+            }
+          ],
+          "component_count": 3,
+          "min_actions": 77,
+          "reward_gr": 2,
+          "hero": true,
+          "unlocks_ability": "ABL-06"
+        },
+        {
+          "id": "ORD-06-02",
+          "order": 2,
+          "robot": "Cart-Hauler",
+          "components": [
+            {
+              "chain": "CHN-06-A",
+              "chain_name": "Hauler Frame Line",
+              "domain": "Frame",
+              "tier": 4,
+              "item": "ITM-06-A4",
+              "name": "Winch Frame",
+              "min_actions": 15
+            },
+            {
+              "chain": "CHN-06-B",
+              "chain_name": "Magnet Parts Line",
+              "domain": "Parts",
+              "tier": 4,
+              "item": "ITM-06-B4",
+              "name": "Winch Arm",
+              "min_actions": 15
+            },
+            {
+              "chain": "CHN-06-C",
+              "chain_name": "Pull Core Line",
+              "domain": "Core",
+              "tier": 2,
+              "item": "ITM-06-C2",
+              "name": "Spark Coil",
+              "min_actions": 3
+            }
+          ],
+          "component_count": 3,
+          "min_actions": 33,
+          "reward_gr": 2,
+          "hero": false,
+          "unlocks_ability": ""
+        },
+        {
+          "id": "ORD-06-03",
+          "order": 3,
+          "robot": "Pipe-Runner",
+          "components": [
+            {
+              "chain": "CHN-06-A",
+              "chain_name": "Hauler Frame Line",
+              "domain": "Frame",
+              "tier": 3,
+              "item": "ITM-06-A3",
+              "name": "Hauler Torso",
+              "min_actions": 7
+            },
+            {
+              "chain": "CHN-06-C",
+              "chain_name": "Pull Core Line",
+              "domain": "Core",
+              "tier": 3,
+              "item": "ITM-06-C3",
+              "name": "Pull Chip",
+              "min_actions": 7
+            }
+          ],
+          "component_count": 2,
+          "min_actions": 14,
+          "reward_gr": 2,
+          "hero": false,
+          "unlocks_ability": ""
+        },
+        {
+          "id": "ORD-06-04",
+          "order": 4,
+          "robot": "Tunnel-Tow",
+          "components": [
+            {
+              "chain": "CHN-06-B",
+              "chain_name": "Magnet Parts Line",
+              "domain": "Parts",
+              "tier": 6,
+              "item": "ITM-06-B6",
+              "name": "Tug's Winch Arm",
+              "min_actions": 63
+            },
+            {
+              "chain": "CHN-06-C",
+              "chain_name": "Pull Core Line",
+              "domain": "Core",
+              "tier": 2,
+              "item": "ITM-06-C2",
+              "name": "Spark Coil",
+              "min_actions": 3
+            }
+          ],
+          "component_count": 2,
+          "min_actions": 66,
+          "reward_gr": 2,
+          "hero": false,
+          "unlocks_ability": ""
+        },
+        {
+          "id": "ORD-06-05",
+          "order": 5,
+          "robot": "Magnet-Buddy",
+          "components": [
+            {
+              "chain": "CHN-06-A",
+              "chain_name": "Hauler Frame Line",
+              "domain": "Frame",
+              "tier": 2,
+              "item": "ITM-06-A2",
+              "name": "Iron Plate",
+              "min_actions": 3
+            },
+            {
+              "chain": "CHN-06-B",
+              "chain_name": "Magnet Parts Line",
+              "domain": "Parts",
+              "tier": 2,
+              "item": "ITM-06-B2",
+              "name": "Tow Hook",
+              "min_actions": 3
+            }
+          ],
+          "component_count": 2,
+          "min_actions": 6,
+          "reward_gr": 2,
+          "hero": false,
+          "unlocks_ability": ""
+        }
+      ],
+      "min_actions": 196,
+      "golden_bolt_actions": 265,
+      "wrap_gr": 10,
+      "golden_bolt_gr": 5,
+      "hotspots": [
+        {
+          "id": "NODE-06-01",
+          "order": 1,
+          "name": "Patch the Rusted Catwalk",
+          "ability": "ABL-01",
+          "action": "Use Patch-Up on the rusted tunnel catwalk.",
+          "outcome": "A fresh patch bridges the rust; Rivet and Tug step across."
+        },
+        {
+          "id": "NODE-06-02",
+          "order": 2,
+          "name": "Pull the Stuck Scrap Cart",
+          "ability": "ABL-06",
+          "action": "Use Magnet Pull on the stuck scrap cart.",
+          "outcome": "Tug's winch line zings; the cart rolls aside with a clatter."
+        },
+        {
+          "id": "NODE-06-03",
+          "order": 3,
+          "name": "Pull the Remote Valve Lever",
+          "ability": "ABL-06",
+          "action": "Use Magnet Pull on the lever across the steam vent.",
+          "outcome": "The lever clunks downward; the steam vent closes and the path clears."
+        },
+        {
+          "id": "NODE-06-04",
+          "order": 4,
+          "name": "Open the Vault Hatch",
+          "ability": "NONE",
+          "action": "Brush the dust off the old maintenance vault hatch and open it.",
+          "outcome": "Inside sits a small memory core, wrapped in a soft cleaning rag. It hums like Rivet."
+        }
+      ],
+      "music_bench": "MUS-008"
+    },
+    {
+      "id": "CH-07",
+      "index": 7,
+      "world": "WLD-03",
+      "title": "The Clogged Heart",
+      "tier": "Hard",
+      "type": "Standard",
+      "minutes": "12-16",
+      "relief": false,
+      "first_try": "64%",
+      "species": "SPC-07",
+      "ability": "ABL-07",
+      "question": "What is hidden behind the collapsed tunnel wall?",
+      "answer": "A maintenance vault holding the first memory core Rivet ever had.",
+      "world_name": "The Maintenance Tunnels",
+      "active_chains": [
+        "CHN-07-A",
+        "CHN-07-B",
+        "CHN-07-C"
+      ],
+      "orders": [
+        {
+          "id": "ORD-07-01",
+          "order": 1,
+          "robot": "Grit",
+          "components": [
+            {
+              "chain": "CHN-07-A",
+              "chain_name": "Drill Frame Line",
+              "domain": "Frame",
+              "tier": 5,
+              "item": "ITM-07-A5",
+              "name": "Tunnel Frame",
+              "min_actions": 31
+            },
+            {
+              "chain": "CHN-07-B",
+              "chain_name": "Bore Parts Line",
+              "domain": "Parts",
+              "tier": 5,
+              "item": "ITM-07-B5",
+              "name": "Tunnel Cutter",
+              "min_actions": 31
+            },
+            {
+              "chain": "CHN-07-C",
+              "chain_name": "Dig Core Line",
+              "domain": "Core",
+              "tier": 4,
+              "item": "ITM-07-C4",
+              "name": "Bore Core",
+              "min_actions": 15
+            }
+          ],
+          "component_count": 3,
+          "min_actions": 77,
+          "reward_gr": 2,
+          "hero": true,
+          "unlocks_ability": "ABL-07"
+        },
+        {
+          "id": "ORD-07-02",
+          "order": 2,
+          "robot": "Rubble-Mole",
+          "components": [
+            {
+              "chain": "CHN-07-A",
+              "chain_name": "Drill Frame Line",
+              "domain": "Frame",
+              "tier": 4,
+              "item": "ITM-07-A4",
+              "name": "Bore Frame",
+              "min_actions": 15
+            },
+            {
+              "chain": "CHN-07-B",
+              "chain_name": "Bore Parts Line",
+              "domain": "Parts",
+              "tier": 4,
+              "item": "ITM-07-B4",
+              "name": "Bore Head",
+              "min_actions": 15
+            },
+            {
+              "chain": "CHN-07-C",
+              "chain_name": "Dig Core Line",
+              "domain": "Core",
+              "tier": 2,
+              "item": "ITM-07-C2",
+              "name": "Grit Chip",
+              "min_actions": 3
+            }
+          ],
+          "component_count": 3,
+          "min_actions": 33,
+          "reward_gr": 2,
+          "hero": false,
+          "unlocks_ability": ""
+        },
+        {
+          "id": "ORD-07-03",
+          "order": 3,
+          "robot": "Dust-Cart",
+          "components": [
+            {
+              "chain": "CHN-07-A",
+              "chain_name": "Drill Frame Line",
+              "domain": "Frame",
+              "tier": 3,
+              "item": "ITM-07-A3",
+              "name": "Drill Torso",
+              "min_actions": 7
+            },
+            {
+              "chain": "CHN-07-C",
+              "chain_name": "Dig Core Line",
+              "domain": "Core",
+              "tier": 3,
+              "item": "ITM-07-C3",
+              "name": "Spin Core",
+              "min_actions": 7
+            }
+          ],
+          "component_count": 2,
+          "min_actions": 14,
+          "reward_gr": 2,
+          "hero": false,
+          "unlocks_ability": ""
+        },
+        {
+          "id": "ORD-07-04",
+          "order": 4,
+          "robot": "Deep-Borer",
+          "components": [
+            {
+              "chain": "CHN-07-B",
+              "chain_name": "Bore Parts Line",
+              "domain": "Parts",
+              "tier": 6,
+              "item": "ITM-07-B6",
+              "name": "Grit's Drill Head",
+              "min_actions": 63
+            },
+            {
+              "chain": "CHN-07-C",
+              "chain_name": "Dig Core Line",
+              "domain": "Core",
+              "tier": 2,
+              "item": "ITM-07-C2",
+              "name": "Grit Chip",
+              "min_actions": 3
+            }
+          ],
+          "component_count": 2,
+          "min_actions": 66,
+          "reward_gr": 2,
+          "hero": false,
+          "unlocks_ability": ""
+        },
+        {
+          "id": "ORD-07-05",
+          "order": 5,
+          "robot": "Dust-Buddy",
+          "components": [
+            {
+              "chain": "CHN-07-A",
+              "chain_name": "Drill Frame Line",
+              "domain": "Frame",
+              "tier": 2,
+              "item": "ITM-07-A2",
+              "name": "Bolted Plate",
+              "min_actions": 3
+            },
+            {
+              "chain": "CHN-07-B",
+              "chain_name": "Bore Parts Line",
+              "domain": "Parts",
+              "tier": 2,
+              "item": "ITM-07-B2",
+              "name": "Chipped Drill",
+              "min_actions": 3
+            }
+          ],
+          "component_count": 2,
+          "min_actions": 6,
+          "reward_gr": 2,
+          "hero": false,
+          "unlocks_ability": ""
+        }
+      ],
+      "min_actions": 196,
+      "golden_bolt_actions": 265,
+      "wrap_gr": 10,
+      "golden_bolt_gr": 5,
+      "hotspots": [
+        {
+          "id": "NODE-07-01",
+          "order": 1,
+          "name": "Pull the Jammed Cart",
+          "ability": "ABL-06",
+          "action": "Use Magnet Pull on the jammed rubble cart.",
+          "outcome": "Tug drags the cart free, uncovering a cracked tunnel wall."
+        },
+        {
+          "id": "NODE-07-02",
+          "order": 2,
+          "name": "Bore Through the Rubble Pile",
+          "ability": "ABL-07",
+          "action": "Use Tunnel Bore on the rubble pile.",
+          "outcome": "Grit spins joyfully; the rubble crumbles into a neat pebble pile."
+        },
+        {
+          "id": "NODE-07-03",
+          "order": 3,
+          "name": "Bore the Floor Duct",
+          "ability": "ABL-07",
+          "action": "Use Tunnel Bore on the sealed floor duct.",
+          "outcome": "A round duct opens, warm air puffing out."
+        },
+        {
+          "id": "NODE-07-04",
+          "order": 4,
+          "name": "Recover the Hidden Core",
+          "ability": "NONE",
+          "action": "Lift the memory core from the vault.",
+          "outcome": "The core fits into Rivet's chest slot; a memory fragment begins to play."
+        }
+      ],
+      "music_bench": "MUS-009"
+    },
+    {
+      "id": "CH-08",
+      "index": 8,
+      "world": "WLD-04",
+      "title": "The Tower's Spark",
+      "tier": "Relax",
+      "type": "Relax",
+      "minutes": "12-16",
+      "relief": true,
+      "first_try": "82%",
+      "species": "SPC-08",
+      "ability": "ABL-08",
+      "question": "Why does MOTHER's Tower spark at every door?",
+      "answer": "MOTHER built spark fields to keep 'unpredictable' robots out; Bumper can shield a friend through them.",
+      "world_name": "MOTHER's Tower",
+      "active_chains": [
+        "CHN-08-A",
+        "CHN-08-B",
+        "CHN-08-C"
+      ],
+      "orders": [
+        {
+          "id": "ORD-08-01",
+          "order": 1,
+          "robot": "Bumper",
+          "components": [
+            {
+              "chain": "CHN-08-A",
+              "chain_name": "Guardian Frame Line",
+              "domain": "Frame",
+              "tier": 5,
+              "item": "ITM-08-A5",
+              "name": "Guard Frame",
+              "min_actions": 31
+            },
+            {
+              "chain": "CHN-08-B",
+              "chain_name": "Shield Parts Line",
+              "domain": "Parts",
+              "tier": 5,
+              "item": "ITM-08-B5",
+              "name": "Guard Plating",
+              "min_actions": 31
+            },
+            {
+              "chain": "CHN-08-C",
+              "chain_name": "Safety Core Line",
+              "domain": "Core",
+              "tier": 4,
+              "item": "ITM-08-C4",
+              "name": "Guard Core",
+              "min_actions": 15
+            }
+          ],
+          "component_count": 3,
+          "min_actions": 77,
+          "reward_gr": 2,
+          "hero": true,
+          "unlocks_ability": "ABL-08"
+        },
+        {
+          "id": "ORD-08-02",
+          "order": 2,
+          "robot": "Spark-Walker",
+          "components": [
+            {
+              "chain": "CHN-08-A",
+              "chain_name": "Guardian Frame Line",
+              "domain": "Frame",
+              "tier": 4,
+              "item": "ITM-08-A4",
+              "name": "Bulwark Frame",
+              "min_actions": 15
+            },
+            {
+              "chain": "CHN-08-B",
+              "chain_name": "Shield Parts Line",
+              "domain": "Parts",
+              "tier": 4,
+              "item": "ITM-08-B4",
+              "name": "Spark Shield",
+              "min_actions": 15
+            },
+            {
+              "chain": "CHN-08-C",
+              "chain_name": "Safety Core Line",
+              "domain": "Core",
+              "tier": 2,
+              "item": "ITM-08-C2",
+              "name": "Flicker Fuse",
+              "min_actions": 3
+            }
+          ],
+          "component_count": 3,
+          "min_actions": 33,
+          "reward_gr": 2,
+          "hero": false,
+          "unlocks_ability": ""
+        },
+        {
+          "id": "ORD-08-03",
+          "order": 3,
+          "robot": "Insulated-Caddy",
+          "components": [
+            {
+              "chain": "CHN-08-A",
+              "chain_name": "Guardian Frame Line",
+              "domain": "Frame",
+              "tier": 3,
+              "item": "ITM-08-A3",
+              "name": "Heavy Torso",
+              "min_actions": 7
+            },
+            {
+              "chain": "CHN-08-C",
+              "chain_name": "Safety Core Line",
+              "domain": "Core",
+              "tier": 3,
+              "item": "ITM-08-C3",
+              "name": "Care Chip",
+              "min_actions": 7
+            }
+          ],
+          "component_count": 2,
+          "min_actions": 14,
+          "reward_gr": 2,
+          "hero": false,
+          "unlocks_ability": ""
+        },
+        {
+          "id": "ORD-08-04",
+          "order": 4,
+          "robot": "Tower-Guardian",
+          "components": [
+            {
+              "chain": "CHN-08-B",
+              "chain_name": "Shield Parts Line",
+              "domain": "Parts",
+              "tier": 6,
+              "item": "ITM-08-B6",
+              "name": "Bumper's Guard Plate",
+              "min_actions": 63
+            },
+            {
+              "chain": "CHN-08-C",
+              "chain_name": "Safety Core Line",
+              "domain": "Core",
+              "tier": 2,
+              "item": "ITM-08-C2",
+              "name": "Flicker Fuse",
+              "min_actions": 3
+            }
+          ],
+          "component_count": 2,
+          "min_actions": 66,
+          "reward_gr": 2,
+          "hero": false,
+          "unlocks_ability": ""
+        },
+        {
+          "id": "ORD-08-05",
+          "order": 5,
+          "robot": "Foam-Buddy",
+          "components": [
+            {
+              "chain": "CHN-08-A",
+              "chain_name": "Guardian Frame Line",
+              "domain": "Frame",
+              "tier": 2,
+              "item": "ITM-08-A2",
+              "name": "Shield Plate",
+              "min_actions": 3
+            },
+            {
+              "chain": "CHN-08-B",
+              "chain_name": "Shield Parts Line",
+              "domain": "Parts",
+              "tier": 2,
+              "item": "ITM-08-B2",
+              "name": "Foam Pad",
+              "min_actions": 3
+            }
+          ],
+          "component_count": 2,
+          "min_actions": 6,
+          "reward_gr": 2,
+          "hero": false,
+          "unlocks_ability": ""
+        }
+      ],
+      "min_actions": 196,
+      "golden_bolt_actions": 265,
+      "wrap_gr": 10,
+      "golden_bolt_gr": 5,
+      "hotspots": [
+        {
+          "id": "NODE-08-01",
+          "order": 1,
+          "name": "Shield the First Spark Field",
+          "ability": "ABL-08",
+          "action": "Use Magnetic Guard at the first spark strip.",
+          "outcome": "Bumper's magnetic dome hums; sparks skate harmlessly around the bubble."
+        },
+        {
+          "id": "NODE-08-02",
+          "order": 2,
+          "name": "Shield the Steam Leak",
+          "ability": "ABL-08",
+          "action": "Use Magnetic Guard across the steam leak.",
+          "outcome": "Warm steam parts around the dome; the walkway stays cool."
+        },
+        {
+          "id": "NODE-08-03",
+          "order": 3,
+          "name": "Whisper the Tower Door",
+          "ability": "ABL-03",
+          "action": "Use Machine Whisper on the tower door.",
+          "outcome": "The door murmurs, 'Only friends today,' and unlocks."
+        },
+        {
+          "id": "NODE-08-04",
+          "order": 4,
+          "name": "Shield Through the Final Arc",
+          "ability": "ABL-08",
+          "action": "Use Magnetic Guard across the final arc.",
+          "outcome": "The dome holds; the great shutter control comes into reach."
+        }
+      ],
+      "music_bench": "MUS-010"
+    },
+    {
+      "id": "CH-09",
+      "index": 9,
+      "world": "WLD-04",
+      "title": "The Tower's Lift",
+      "tier": "Challenge",
+      "type": "Boss/story",
+      "minutes": "13-18",
+      "relief": false,
+      "first_try": "60%",
+      "species": "SPC-09",
+      "ability": "ABL-09",
+      "question": "How does anyone reach MOTHER's core at the top of the tower?",
+      "answer": "A great service lift; its shutters and platforms only move when someone lifts them by hand.",
+      "world_name": "MOTHER's Tower",
+      "active_chains": [
+        "CHN-09-A",
+        "CHN-09-B",
+        "CHN-09-C"
+      ],
+      "orders": [
+        {
+          "id": "ORD-09-01",
+          "order": 1,
+          "robot": "Lift",
+          "components": [
+            {
+              "chain": "CHN-09-A",
+              "chain_name": "Lifter Frame Line",
+              "domain": "Frame",
+              "tier": 5,
+              "item": "ITM-09-A5",
+              "name": "Tower Frame",
+              "min_actions": 31
+            },
+            {
+              "chain": "CHN-09-B",
+              "chain_name": "Jack Parts Line",
+              "domain": "Parts",
+              "tier": 5,
+              "item": "ITM-09-B5",
+              "name": "Hoist Rail",
+              "min_actions": 31
+            },
+            {
+              "chain": "CHN-09-C",
+              "chain_name": "Rise Core Line",
+              "domain": "Core",
+              "tier": 4,
+              "item": "ITM-09-C4",
+              "name": "Spring Core",
+              "min_actions": 15
+            }
+          ],
+          "component_count": 3,
+          "min_actions": 77,
+          "reward_gr": 2,
+          "hero": true,
+          "unlocks_ability": "ABL-09"
+        },
+        {
+          "id": "ORD-09-02",
+          "order": 2,
+          "robot": "Cargo-Elevator",
+          "components": [
+            {
+              "chain": "CHN-09-A",
+              "chain_name": "Lifter Frame Line",
+              "domain": "Frame",
+              "tier": 4,
+              "item": "ITM-09-A4",
+              "name": "Counterweight Frame",
+              "min_actions": 15
+            },
+            {
+              "chain": "CHN-09-B",
+              "chain_name": "Jack Parts Line",
+              "domain": "Parts",
+              "tier": 4,
+              "item": "ITM-09-B4",
+              "name": "Jack Arm",
+              "min_actions": 15
+            },
+            {
+              "chain": "CHN-09-C",
+              "chain_name": "Rise Core Line",
+              "domain": "Core",
+              "tier": 2,
+              "item": "ITM-09-C2",
+              "name": "Lift Chip",
+              "min_actions": 3
+            }
+          ],
+          "component_count": 3,
+          "min_actions": 33,
+          "reward_gr": 2,
+          "hero": false,
+          "unlocks_ability": ""
+        },
+        {
+          "id": "ORD-09-03",
+          "order": 3,
+          "robot": "Stair-Climber",
+          "components": [
+            {
+              "chain": "CHN-09-A",
+              "chain_name": "Lifter Frame Line",
+              "domain": "Frame",
+              "tier": 3,
+              "item": "ITM-09-A3",
+              "name": "Lifter Torso",
+              "min_actions": 7
+            },
+            {
+              "chain": "CHN-09-C",
+              "chain_name": "Rise Core Line",
+              "domain": "Core",
+              "tier": 3,
+              "item": "ITM-09-C3",
+              "name": "Balance Core",
+              "min_actions": 7
+            }
+          ],
+          "component_count": 2,
+          "min_actions": 14,
+          "reward_gr": 2,
+          "hero": false,
+          "unlocks_ability": ""
+        },
+        {
+          "id": "ORD-09-04",
+          "order": 4,
+          "robot": "High-Hoist",
+          "components": [
+            {
+              "chain": "CHN-09-B",
+              "chain_name": "Jack Parts Line",
+              "domain": "Parts",
+              "tier": 6,
+              "item": "ITM-09-B6",
+              "name": "Lift's Jack Arm",
+              "min_actions": 63
+            },
+            {
+              "chain": "CHN-09-C",
+              "chain_name": "Rise Core Line",
+              "domain": "Core",
+              "tier": 2,
+              "item": "ITM-09-C2",
+              "name": "Lift Chip",
+              "min_actions": 3
+            }
+          ],
+          "component_count": 2,
+          "min_actions": 66,
+          "reward_gr": 2,
+          "hero": false,
+          "unlocks_ability": ""
+        },
+        {
+          "id": "ORD-09-05",
+          "order": 5,
+          "robot": "Jack-Buddy",
+          "components": [
+            {
+              "chain": "CHN-09-A",
+              "chain_name": "Lifter Frame Line",
+              "domain": "Frame",
+              "tier": 2,
+              "item": "ITM-09-A2",
+              "name": "Steel Plate",
+              "min_actions": 3
+            },
+            {
+              "chain": "CHN-09-B",
+              "chain_name": "Jack Parts Line",
+              "domain": "Parts",
+              "tier": 2,
+              "item": "ITM-09-B2",
+              "name": "Ratchet Paw",
+              "min_actions": 3
+            }
+          ],
+          "component_count": 2,
+          "min_actions": 6,
+          "reward_gr": 2,
+          "hero": false,
+          "unlocks_ability": ""
+        }
+      ],
+      "min_actions": 196,
+      "golden_bolt_actions": 265,
+      "wrap_gr": 10,
+      "golden_bolt_gr": 5,
+      "hotspots": [
+        {
+          "id": "NODE-09-01",
+          "order": 1,
+          "name": "Shield the Shutter Sparks",
+          "ability": "ABL-08",
+          "action": "Use Magnetic Guard at the shutter spark vent.",
+          "outcome": "The sparks calm around Bumper's shield."
+        },
+        {
+          "id": "NODE-09-02",
+          "order": 2,
+          "name": "Lift the Great Shutter",
+          "ability": "ABL-09",
+          "action": "Use Lift Up on the great tower shutter.",
+          "outcome": "Lift's jack arm rises; the shutter rolls upward with a groan."
+        },
+        {
+          "id": "NODE-09-03",
+          "order": 3,
+          "name": "Lift the Core Platform",
+          "ability": "ABL-09",
+          "action": "Use Lift Up on the core platform chain.",
+          "outcome": "The platform climbs steadily as Lift counts, 'One... two... almost there.'"
+        },
+        {
+          "id": "NODE-09-04",
+          "order": 4,
+          "name": "Whisper the Lift Console",
+          "ability": "ABL-03",
+          "action": "Use Machine Whisper on the lift console.",
+          "outcome": "The console says, 'I remember you, little maintenance unit,' and opens the top door."
+        }
+      ],
+      "music_bench": "MUS-011"
+    },
+    {
+      "id": "CH-10",
+      "index": 10,
+      "world": "WLD-05",
+      "title": "The Core of MOTHER",
+      "tier": "Expert",
+      "type": "Finale",
+      "minutes": "20-26",
+      "relief": false,
+      "first_try": "58%",
+      "species": "SPC-10",
+      "ability": "ABL-10",
+      "question": "Who is Rivet, and what should happen to MOTHER?",
+      "answer": "Rivet was the first robot to become a person; now Rivet can give MOTHER the freedom to be imperfect or shut MOTHER down.",
+      "world_name": "The Core Chamber",
+      "active_chains": [
+        "CHN-10-A",
+        "CHN-10-B",
+        "CHN-10-C"
+      ],
+      "orders": [
+        {
+          "id": "ORD-10-01",
+          "order": 1,
+          "robot": "Rivet, Whole",
+          "components": [
+            {
+              "chain": "CHN-10-A",
+              "chain_name": "Original Frame Line",
+              "domain": "Frame",
+              "tier": 6,
+              "item": "ITM-10-A6",
+              "name": "Rivet's Whole Frame",
+              "min_actions": 63
+            },
+            {
+              "chain": "CHN-10-B",
+              "chain_name": "Original Parts Line",
+              "domain": "Parts",
+              "tier": 6,
+              "item": "ITM-10-B6",
+              "name": "Rivet's Whole Arm",
+              "min_actions": 63
+            },
+            {
+              "chain": "CHN-10-C",
+              "chain_name": "Original Core Line",
+              "domain": "Core",
+              "tier": 6,
+              "item": "ITM-10-C6",
+              "name": "Rivet's Whole Core",
+              "min_actions": 63
+            }
+          ],
+          "component_count": 3,
+          "min_actions": 189,
+          "reward_gr": 2,
+          "hero": true,
+          "unlocks_ability": "ABL-10"
+        },
+        {
+          "id": "ORD-10-02",
+          "order": 2,
+          "robot": "The First Question",
+          "components": [
+            {
+              "chain": "CHN-10-A",
+              "chain_name": "Original Frame Line",
+              "domain": "Frame",
+              "tier": 4,
+              "item": "ITM-10-A4",
+              "name": "Rivet's First Body",
+              "min_actions": 15
+            },
+            {
+              "chain": "CHN-10-C",
+              "chain_name": "Original Core Line",
+              "domain": "Core",
+              "tier": 4,
+              "item": "ITM-10-C4",
+              "name": "Rivet's True Core",
+              "min_actions": 15
+            }
+          ],
+          "component_count": 2,
+          "min_actions": 30,
+          "reward_gr": 2,
+          "hero": false,
+          "unlocks_ability": ""
+        },
+        {
+          "id": "ORD-10-03",
+          "order": 3,
+          "robot": "The First Tools",
+          "components": [
+            {
+              "chain": "CHN-10-A",
+              "chain_name": "Original Frame Line",
+              "domain": "Frame",
+              "tier": 3,
+              "item": "ITM-10-A3",
+              "name": "Rivet's First Frame",
+              "min_actions": 7
+            },
+            {
+              "chain": "CHN-10-B",
+              "chain_name": "Original Parts Line",
+              "domain": "Parts",
+              "tier": 4,
+              "item": "ITM-10-B4",
+              "name": "Rivet's First Tools",
+              "min_actions": 15
+            }
+          ],
+          "component_count": 2,
+          "min_actions": 22,
+          "reward_gr": 2,
+          "hero": false,
+          "unlocks_ability": ""
+        },
+        {
+          "id": "ORD-10-04",
+          "order": 4,
+          "robot": "The Hidden Memory",
+          "components": [
+            {
+              "chain": "CHN-10-B",
+              "chain_name": "Original Parts Line",
+              "domain": "Parts",
+              "tier": 3,
+              "item": "ITM-10-B3",
+              "name": "Magnetic Hand",
+              "min_actions": 7
+            },
+            {
+              "chain": "CHN-10-C",
+              "chain_name": "Original Core Line",
+              "domain": "Core",
+              "tier": 3,
+              "item": "ITM-10-C3",
+              "name": "Hidden Memory",
+              "min_actions": 7
+            }
+          ],
+          "component_count": 2,
+          "min_actions": 14,
+          "reward_gr": 2,
+          "hero": false,
+          "unlocks_ability": ""
+        },
+        {
+          "id": "ORD-10-05",
+          "order": 5,
+          "robot": "The First Spark",
+          "components": [
+            {
+              "chain": "CHN-10-A",
+              "chain_name": "Original Frame Line",
+              "domain": "Frame",
+              "tier": 2,
+              "item": "ITM-10-A2",
+              "name": "Original Plate",
+              "min_actions": 3
+            },
+            {
+              "chain": "CHN-10-C",
+              "chain_name": "Original Core Line",
+              "domain": "Core",
+              "tier": 2,
+              "item": "ITM-10-C2",
+              "name": "First Question",
+              "min_actions": 3
+            }
+          ],
+          "component_count": 2,
+          "min_actions": 6,
+          "reward_gr": 2,
+          "hero": false,
+          "unlocks_ability": ""
+        },
+        {
+          "id": "ORD-10-06",
+          "order": 6,
+          "robot": "The Open Heart",
+          "components": [
+            {
+              "chain": "CHN-10-A",
+              "chain_name": "Original Frame Line",
+              "domain": "Frame",
+              "tier": 5,
+              "item": "ITM-10-A5",
+              "name": "Heart Frame",
+              "min_actions": 31
+            },
+            {
+              "chain": "CHN-10-B",
+              "chain_name": "Original Parts Line",
+              "domain": "Parts",
+              "tier": 5,
+              "item": "ITM-10-B5",
+              "name": "Memory Magnet",
+              "min_actions": 31
+            }
+          ],
+          "component_count": 2,
+          "min_actions": 62,
+          "reward_gr": 2,
+          "hero": false,
+          "unlocks_ability": ""
+        }
+      ],
+      "min_actions": 323,
+      "golden_bolt_actions": 440,
+      "wrap_gr": 14,
+      "golden_bolt_gr": 5,
+      "hotspots": [
+        {
+          "id": "NODE-10-01",
+          "order": 1,
+          "name": "Shield the Core Spark Moat",
+          "ability": "ABL-08",
+          "action": "Use Magnetic Guard across the spark moat.",
+          "outcome": "Bumper's dome carries everyone over the crackling moat."
+        },
+        {
+          "id": "NODE-10-02",
+          "order": 2,
+          "name": "Lift the Core Bridge",
+          "ability": "ABL-09",
+          "action": "Use Lift Up on the core bridge counterweight.",
+          "outcome": "The bridge rises and locks into place."
+        },
+        {
+          "id": "NODE-10-03",
+          "order": 3,
+          "name": "Whisper the Heart Console",
+          "ability": "ABL-03",
+          "action": "Use Machine Whisper on MOTHER's heart console.",
+          "outcome": "MOTHER's great lens turns toward Rivet: 'You are the unit that asked why.'"
+        },
+        {
+          "id": "NODE-10-04",
+          "order": 4,
+          "name": "Play the Lost Lullaby",
+          "ability": "ABL-05",
+          "action": "Use Memory Song with Hum and all the friends.",
+          "outcome": "The old factory song fills the chamber; every robot's light joins in."
+        },
+        {
+          "id": "NODE-10-05",
+          "order": 5,
+          "name": "Spark Link",
+          "ability": "ABL-10",
+          "action": "Use Spark Link at MOTHER's core and choose the ending.",
+          "outcome": "Rivet's whole core opens; the player chooses The Imperfect Dawn or The Quiet Workshop."
+        }
+      ],
+      "music_bench": "MUS-012"
+    }
+  ],
+  "chains": [
+    {
+      "id": "CHN-01-A",
+      "chapter": "CH-01",
+      "letter": "A",
+      "name": "Patch Frame Line",
+      "domain": "Frame",
+      "theme": "cleaning-robot frames growing into Patch's sturdy body",
+      "items": [
+        {
+          "id": "ITM-01-A1",
+          "tier": 1,
+          "name": "Loose Bolt"
+        },
+        {
+          "id": "ITM-01-A2",
+          "tier": 2,
+          "name": "Scrap Plate"
+        },
+        {
+          "id": "ITM-01-A3",
+          "tier": 3,
+          "name": "Tiny Torso"
+        },
+        {
+          "id": "ITM-01-A4",
+          "tier": 4,
+          "name": "Scrub Chassis"
+        },
+        {
+          "id": "ITM-01-A5",
+          "tier": 5,
+          "name": "Utility Frame"
+        },
+        {
+          "id": "ITM-01-A6",
+          "tier": 6,
+          "name": "Patch's Frame"
+        }
+      ]
+    },
+    {
+      "id": "CHN-01-B",
+      "chapter": "CH-01",
+      "letter": "B",
+      "name": "Builder Arm Line",
+      "domain": "Parts",
+      "theme": "attachments from a wire stub to a construction arm",
+      "items": [
+        {
+          "id": "ITM-01-B1",
+          "tier": 1,
+          "name": "Wire Stub"
+        },
+        {
+          "id": "ITM-01-B2",
+          "tier": 2,
+          "name": "Brush Arm"
+        },
+        {
+          "id": "ITM-01-B3",
+          "tier": 3,
+          "name": "Scrub Nozzle"
+        },
+        {
+          "id": "ITM-01-B4",
+          "tier": 4,
+          "name": "Spare Clamp"
+        },
+        {
+          "id": "ITM-01-B5",
+          "tier": 5,
+          "name": "Construction Arm"
+        },
+        {
+          "id": "ITM-01-B6",
+          "tier": 6,
+          "name": "Patch's Builder Arm"
+        }
+      ]
+    },
+    {
+      "id": "CHN-01-C",
+      "chapter": "CH-01",
+      "letter": "C",
+      "name": "First Spark Line",
+      "domain": "Core",
+      "theme": "tiny cores that learn to care",
+      "items": [
+        {
+          "id": "ITM-01-C1",
+          "tier": 1,
+          "name": "Dead Cell"
+        },
+        {
+          "id": "ITM-01-C2",
+          "tier": 2,
+          "name": "Flicker Chip"
+        },
+        {
+          "id": "ITM-01-C3",
+          "tier": 3,
+          "name": "Chirp Core"
+        },
+        {
+          "id": "ITM-01-C4",
+          "tier": 4,
+          "name": "Memory Spark"
+        },
+        {
+          "id": "ITM-01-C5",
+          "tier": 5,
+          "name": "Kindness Core"
+        },
+        {
+          "id": "ITM-01-C6",
+          "tier": 6,
+          "name": "Patch's First Core"
+        }
+      ]
+    },
+    {
+      "id": "CHN-02-A",
+      "chapter": "CH-02",
+      "letter": "A",
+      "name": "Scout Frame Line",
+      "domain": "Frame",
+      "theme": "patrol frames growing into Skylark's airframe",
+      "items": [
+        {
+          "id": "ITM-02-A1",
+          "tier": 1,
+          "name": "Bent Bracket"
+        },
+        {
+          "id": "ITM-02-A2",
+          "tier": 2,
+          "name": "Guard Plate"
+        },
+        {
+          "id": "ITM-02-A3",
+          "tier": 3,
+          "name": "Light Torso"
+        },
+        {
+          "id": "ITM-02-A4",
+          "tier": 4,
+          "name": "Patrol Frame"
+        },
+        {
+          "id": "ITM-02-A5",
+          "tier": 5,
+          "name": "Security Frame"
+        },
+        {
+          "id": "ITM-02-A6",
+          "tier": 6,
+          "name": "Skylark's Frame"
+        }
+      ]
+    },
+    {
+      "id": "CHN-02-B",
+      "chapter": "CH-02",
+      "letter": "B",
+      "name": "Wing Line",
+      "domain": "Parts",
+      "theme": "wings and flight parts from wire feathers to a wing array",
+      "items": [
+        {
+          "id": "ITM-02-B1",
+          "tier": 1,
+          "name": "Wire Feather"
+        },
+        {
+          "id": "ITM-02-B2",
+          "tier": 2,
+          "name": "Tin Quill"
+        },
+        {
+          "id": "ITM-02-B3",
+          "tier": 3,
+          "name": "Hinge Wing"
+        },
+        {
+          "id": "ITM-02-B4",
+          "tier": 4,
+          "name": "Folded Wing"
+        },
+        {
+          "id": "ITM-02-B5",
+          "tier": 5,
+          "name": "Patrol Wing"
+        },
+        {
+          "id": "ITM-02-B6",
+          "tier": 6,
+          "name": "Skylark's Wing Array"
+        }
+      ]
+    },
+    {
+      "id": "CHN-02-C",
+      "chapter": "CH-02",
+      "letter": "C",
+      "name": "Scan Core Line",
+      "domain": "Core",
+      "theme": "scanning cores that learn courage",
+      "items": [
+        {
+          "id": "ITM-02-C1",
+          "tier": 1,
+          "name": "Blank Cell"
+        },
+        {
+          "id": "ITM-02-C2",
+          "tier": 2,
+          "name": "Blink Chip"
+        },
+        {
+          "id": "ITM-02-C3",
+          "tier": 3,
+          "name": "Radar Pip"
+        },
+        {
+          "id": "ITM-02-C4",
+          "tier": 4,
+          "name": "Scan Core"
+        },
+        {
+          "id": "ITM-02-C5",
+          "tier": 5,
+          "name": "Altitude Core"
+        },
+        {
+          "id": "ITM-02-C6",
+          "tier": 6,
+          "name": "Skylark's Courage Core"
+        }
+      ]
+    },
+    {
+      "id": "CHN-03-A",
+      "chapter": "CH-03",
+      "letter": "A",
+      "name": "Courier Frame Line",
+      "domain": "Frame",
+      "theme": "courier frames growing into Echo's listening body",
+      "items": [
+        {
+          "id": "ITM-03-A1",
+          "tier": 1,
+          "name": "Loose Pin"
+        },
+        {
+          "id": "ITM-03-A2",
+          "tier": 2,
+          "name": "Tin Plate"
+        },
+        {
+          "id": "ITM-03-A3",
+          "tier": 3,
+          "name": "Courier Torso"
+        },
+        {
+          "id": "ITM-03-A4",
+          "tier": 4,
+          "name": "Relay Frame"
+        },
+        {
+          "id": "ITM-03-A5",
+          "tier": 5,
+          "name": "Signal Frame"
+        },
+        {
+          "id": "ITM-03-A6",
+          "tier": 6,
+          "name": "Echo's Frame"
+        }
+      ]
+    },
+    {
+      "id": "CHN-03-B",
+      "chapter": "CH-03",
+      "letter": "B",
+      "name": "Speaker Parts Line",
+      "domain": "Parts",
+      "theme": "speakers and heads from a tin cone to Echo's communicator head",
+      "items": [
+        {
+          "id": "ITM-03-B1",
+          "tier": 1,
+          "name": "Loose Wire"
+        },
+        {
+          "id": "ITM-03-B2",
+          "tier": 2,
+          "name": "Tin Cone"
+        },
+        {
+          "id": "ITM-03-B3",
+          "tier": 3,
+          "name": "Small Speaker"
+        },
+        {
+          "id": "ITM-03-B4",
+          "tier": 4,
+          "name": "Megaphone Horn"
+        },
+        {
+          "id": "ITM-03-B5",
+          "tier": 5,
+          "name": "Resonator Ear"
+        },
+        {
+          "id": "ITM-03-B6",
+          "tier": 6,
+          "name": "Echo's Communicator Head"
+        }
+      ]
+    },
+    {
+      "id": "CHN-03-C",
+      "chapter": "CH-03",
+      "letter": "C",
+      "name": "Whisper Core Line",
+      "domain": "Core",
+      "theme": "cores that learn to listen",
+      "items": [
+        {
+          "id": "ITM-03-C1",
+          "tier": 1,
+          "name": "Silent Cell"
+        },
+        {
+          "id": "ITM-03-C2",
+          "tier": 2,
+          "name": "Static Chip"
+        },
+        {
+          "id": "ITM-03-C3",
+          "tier": 3,
+          "name": "Beep Core"
+        },
+        {
+          "id": "ITM-03-C4",
+          "tier": 4,
+          "name": "Relay Core"
+        },
+        {
+          "id": "ITM-03-C5",
+          "tier": 5,
+          "name": "Empathy Core"
+        },
+        {
+          "id": "ITM-03-C6",
+          "tier": 6,
+          "name": "Echo's Listening Core"
+        }
+      ]
+    },
+    {
+      "id": "CHN-04-A",
+      "chapter": "CH-04",
+      "letter": "A",
+      "name": "Lamp Frame Line",
+      "domain": "Frame",
+      "theme": "lamp frames growing into Glow's gentle body",
+      "items": [
+        {
+          "id": "ITM-04-A1",
+          "tier": 1,
+          "name": "Tiny Pin"
+        },
+        {
+          "id": "ITM-04-A2",
+          "tier": 2,
+          "name": "Glass Plate"
+        },
+        {
+          "id": "ITM-04-A3",
+          "tier": 3,
+          "name": "Lamp Torso"
+        },
+        {
+          "id": "ITM-04-A4",
+          "tier": 4,
+          "name": "Lab Frame"
+        },
+        {
+          "id": "ITM-04-A5",
+          "tier": 5,
+          "name": "Light Rig"
+        },
+        {
+          "id": "ITM-04-A6",
+          "tier": 6,
+          "name": "Glow's Frame"
+        }
+      ]
+    },
+    {
+      "id": "CHN-04-B",
+      "chapter": "CH-04",
+      "letter": "B",
+      "name": "Lamp Parts Line",
+      "domain": "Parts",
+      "theme": "lamps and lenses from a dead bulb to Glow's lamp crown",
+      "items": [
+        {
+          "id": "ITM-04-B1",
+          "tier": 1,
+          "name": "Dead Bulb"
+        },
+        {
+          "id": "ITM-04-B2",
+          "tier": 2,
+          "name": "Glass Wick"
+        },
+        {
+          "id": "ITM-04-B3",
+          "tier": 3,
+          "name": "Flicker Tube"
+        },
+        {
+          "id": "ITM-04-B4",
+          "tier": 4,
+          "name": "Halo Lamp"
+        },
+        {
+          "id": "ITM-04-B5",
+          "tier": 5,
+          "name": "Flood Array"
+        },
+        {
+          "id": "ITM-04-B6",
+          "tier": 6,
+          "name": "Glow's Lamp Crown"
+        }
+      ]
+    },
+    {
+      "id": "CHN-04-C",
+      "chapter": "CH-04",
+      "letter": "C",
+      "name": "Beam Core Line",
+      "domain": "Core",
+      "theme": "beam cores that learn to shine softly",
+      "items": [
+        {
+          "id": "ITM-04-C1",
+          "tier": 1,
+          "name": "Dim Cell"
+        },
+        {
+          "id": "ITM-04-C2",
+          "tier": 2,
+          "name": "Spark Chip"
+        },
+        {
+          "id": "ITM-04-C3",
+          "tier": 3,
+          "name": "Prism Pip"
+        },
+        {
+          "id": "ITM-04-C4",
+          "tier": 4,
+          "name": "Beam Core"
+        },
+        {
+          "id": "ITM-04-C5",
+          "tier": 5,
+          "name": "Bright Core"
+        },
+        {
+          "id": "ITM-04-C6",
+          "tier": 6,
+          "name": "Glow's Soft Core"
+        }
+      ]
+    },
+    {
+      "id": "CHN-05-A",
+      "chapter": "CH-05",
+      "letter": "A",
+      "name": "Tune Frame Line",
+      "domain": "Frame",
+      "theme": "resonant frames growing into Hum's vintage body",
+      "items": [
+        {
+          "id": "ITM-05-A1",
+          "tier": 1,
+          "name": "Tuning Pin"
+        },
+        {
+          "id": "ITM-05-A2",
+          "tier": 2,
+          "name": "Brass Plate"
+        },
+        {
+          "id": "ITM-05-A3",
+          "tier": 3,
+          "name": "Music Torso"
+        },
+        {
+          "id": "ITM-05-A4",
+          "tier": 4,
+          "name": "Resonance Frame"
+        },
+        {
+          "id": "ITM-05-A5",
+          "tier": 5,
+          "name": "Song Frame"
+        },
+        {
+          "id": "ITM-05-A6",
+          "tier": 6,
+          "name": "Hum's Frame"
+        }
+      ]
+    },
+    {
+      "id": "CHN-05-B",
+      "chapter": "CH-05",
+      "letter": "B",
+      "name": "Music Parts Line",
+      "domain": "Parts",
+      "theme": "musical components from a loose string to Hum's songbox",
+      "items": [
+        {
+          "id": "ITM-05-B1",
+          "tier": 1,
+          "name": "Loose String"
+        },
+        {
+          "id": "ITM-05-B2",
+          "tier": 2,
+          "name": "Brass Bell"
+        },
+        {
+          "id": "ITM-05-B3",
+          "tier": 3,
+          "name": "Tin Whistle"
+        },
+        {
+          "id": "ITM-05-B4",
+          "tier": 4,
+          "name": "Pocket Horn"
+        },
+        {
+          "id": "ITM-05-B5",
+          "tier": 5,
+          "name": "Chord Box"
+        },
+        {
+          "id": "ITM-05-B6",
+          "tier": 6,
+          "name": "Hum's Songbox"
+        }
+      ]
+    },
+    {
+      "id": "CHN-05-C",
+      "chapter": "CH-05",
+      "letter": "C",
+      "name": "Melody Core Line",
+      "domain": "Core",
+      "theme": "memory cores that remember songs",
+      "items": [
+        {
+          "id": "ITM-05-C1",
+          "tier": 1,
+          "name": "Mute Cell"
+        },
+        {
+          "id": "ITM-05-C2",
+          "tier": 2,
+          "name": "Note Chip"
+        },
+        {
+          "id": "ITM-05-C3",
+          "tier": 3,
+          "name": "Song Core"
+        },
+        {
+          "id": "ITM-05-C4",
+          "tier": 4,
+          "name": "Melody Core"
+        },
+        {
+          "id": "ITM-05-C5",
+          "tier": 5,
+          "name": "Memory Core"
+        },
+        {
+          "id": "ITM-05-C6",
+          "tier": 6,
+          "name": "Hum's Refrain Core"
+        }
+      ]
+    },
+    {
+      "id": "CHN-06-A",
+      "chapter": "CH-06",
+      "letter": "A",
+      "name": "Hauler Frame Line",
+      "domain": "Frame",
+      "theme": "strong hauler frames growing into Tug's body",
+      "items": [
+        {
+          "id": "ITM-06-A1",
+          "tier": 1,
+          "name": "Loose Cotter"
+        },
+        {
+          "id": "ITM-06-A2",
+          "tier": 2,
+          "name": "Iron Plate"
+        },
+        {
+          "id": "ITM-06-A3",
+          "tier": 3,
+          "name": "Hauler Torso"
+        },
+        {
+          "id": "ITM-06-A4",
+          "tier": 4,
+          "name": "Winch Frame"
+        },
+        {
+          "id": "ITM-06-A5",
+          "tier": 5,
+          "name": "Strong Frame"
+        },
+        {
+          "id": "ITM-06-A6",
+          "tier": 6,
+          "name": "Tug's Frame"
+        }
+      ]
+    },
+    {
+      "id": "CHN-06-B",
+      "chapter": "CH-06",
+      "letter": "B",
+      "name": "Magnet Parts Line",
+      "domain": "Parts",
+      "theme": "magnetic winch parts from a hook wire to Tug's winch arm",
+      "items": [
+        {
+          "id": "ITM-06-B1",
+          "tier": 1,
+          "name": "Hook Wire"
+        },
+        {
+          "id": "ITM-06-B2",
+          "tier": 2,
+          "name": "Tow Hook"
+        },
+        {
+          "id": "ITM-06-B3",
+          "tier": 3,
+          "name": "Scrap Magnet"
+        },
+        {
+          "id": "ITM-06-B4",
+          "tier": 4,
+          "name": "Winch Arm"
+        },
+        {
+          "id": "ITM-06-B5",
+          "tier": 5,
+          "name": "Pull Clamp"
+        },
+        {
+          "id": "ITM-06-B6",
+          "tier": 6,
+          "name": "Tug's Winch Arm"
+        }
+      ]
+    },
+    {
+      "id": "CHN-06-C",
+      "chapter": "CH-06",
+      "letter": "C",
+      "name": "Pull Core Line",
+      "domain": "Core",
+      "theme": "pull cores that learn gentleness",
+      "items": [
+        {
+          "id": "ITM-06-C1",
+          "tier": 1,
+          "name": "Dead Coil"
+        },
+        {
+          "id": "ITM-06-C2",
+          "tier": 2,
+          "name": "Spark Coil"
+        },
+        {
+          "id": "ITM-06-C3",
+          "tier": 3,
+          "name": "Pull Chip"
+        },
+        {
+          "id": "ITM-06-C4",
+          "tier": 4,
+          "name": "Magnet Core"
+        },
+        {
+          "id": "ITM-06-C5",
+          "tier": 5,
+          "name": "Anchor Core"
+        },
+        {
+          "id": "ITM-06-C6",
+          "tier": 6,
+          "name": "Tug's Gentle Core"
+        }
+      ]
+    },
+    {
+      "id": "CHN-07-A",
+      "chapter": "CH-07",
+      "letter": "A",
+      "name": "Drill Frame Line",
+      "domain": "Frame",
+      "theme": "drill frames growing into Grit's sturdy body",
+      "items": [
+        {
+          "id": "ITM-07-A1",
+          "tier": 1,
+          "name": "Loose Nut"
+        },
+        {
+          "id": "ITM-07-A2",
+          "tier": 2,
+          "name": "Bolted Plate"
+        },
+        {
+          "id": "ITM-07-A3",
+          "tier": 3,
+          "name": "Drill Torso"
+        },
+        {
+          "id": "ITM-07-A4",
+          "tier": 4,
+          "name": "Bore Frame"
+        },
+        {
+          "id": "ITM-07-A5",
+          "tier": 5,
+          "name": "Tunnel Frame"
+        },
+        {
+          "id": "ITM-07-A6",
+          "tier": 6,
+          "name": "Grit's Frame"
+        }
+      ]
+    },
+    {
+      "id": "CHN-07-B",
+      "chapter": "CH-07",
+      "letter": "B",
+      "name": "Bore Parts Line",
+      "domain": "Parts",
+      "theme": "drill bits from a dull bit to Grit's drill head",
+      "items": [
+        {
+          "id": "ITM-07-B1",
+          "tier": 1,
+          "name": "Dull Bit"
+        },
+        {
+          "id": "ITM-07-B2",
+          "tier": 2,
+          "name": "Chipped Drill"
+        },
+        {
+          "id": "ITM-07-B3",
+          "tier": 3,
+          "name": "Spiral Bit"
+        },
+        {
+          "id": "ITM-07-B4",
+          "tier": 4,
+          "name": "Bore Head"
+        },
+        {
+          "id": "ITM-07-B5",
+          "tier": 5,
+          "name": "Tunnel Cutter"
+        },
+        {
+          "id": "ITM-07-B6",
+          "tier": 6,
+          "name": "Grit's Drill Head"
+        }
+      ]
+    },
+    {
+      "id": "CHN-07-C",
+      "chapter": "CH-07",
+      "letter": "C",
+      "name": "Dig Core Line",
+      "domain": "Core",
+      "theme": "stubborn cores that never quit",
+      "items": [
+        {
+          "id": "ITM-07-C1",
+          "tier": 1,
+          "name": "Clogged Cell"
+        },
+        {
+          "id": "ITM-07-C2",
+          "tier": 2,
+          "name": "Grit Chip"
+        },
+        {
+          "id": "ITM-07-C3",
+          "tier": 3,
+          "name": "Spin Core"
+        },
+        {
+          "id": "ITM-07-C4",
+          "tier": 4,
+          "name": "Bore Core"
+        },
+        {
+          "id": "ITM-07-C5",
+          "tier": 5,
+          "name": "Stone Core"
+        },
+        {
+          "id": "ITM-07-C6",
+          "tier": 6,
+          "name": "Grit's Stubborn Core"
+        }
+      ]
+    },
+    {
+      "id": "CHN-08-A",
+      "chapter": "CH-08",
+      "letter": "A",
+      "name": "Guardian Frame Line",
+      "domain": "Frame",
+      "theme": "heavy guardian frames growing into Bumper's body",
+      "items": [
+        {
+          "id": "ITM-08-A1",
+          "tier": 1,
+          "name": "Loose Rivet"
+        },
+        {
+          "id": "ITM-08-A2",
+          "tier": 2,
+          "name": "Shield Plate"
+        },
+        {
+          "id": "ITM-08-A3",
+          "tier": 3,
+          "name": "Heavy Torso"
+        },
+        {
+          "id": "ITM-08-A4",
+          "tier": 4,
+          "name": "Bulwark Frame"
+        },
+        {
+          "id": "ITM-08-A5",
+          "tier": 5,
+          "name": "Guard Frame"
+        },
+        {
+          "id": "ITM-08-A6",
+          "tier": 6,
+          "name": "Bumper's Frame"
+        }
+      ]
+    },
+    {
+      "id": "CHN-08-B",
+      "chapter": "CH-08",
+      "letter": "B",
+      "name": "Shield Parts Line",
+      "domain": "Parts",
+      "theme": "padding and plating from a thin sheet to Bumper's guard plate",
+      "items": [
+        {
+          "id": "ITM-08-B1",
+          "tier": 1,
+          "name": "Thin Sheet"
+        },
+        {
+          "id": "ITM-08-B2",
+          "tier": 2,
+          "name": "Foam Pad"
+        },
+        {
+          "id": "ITM-08-B3",
+          "tier": 3,
+          "name": "Insulated Plate"
+        },
+        {
+          "id": "ITM-08-B4",
+          "tier": 4,
+          "name": "Spark Shield"
+        },
+        {
+          "id": "ITM-08-B5",
+          "tier": 5,
+          "name": "Guard Plating"
+        },
+        {
+          "id": "ITM-08-B6",
+          "tier": 6,
+          "name": "Bumper's Guard Plate"
+        }
+      ]
+    },
+    {
+      "id": "CHN-08-C",
+      "chapter": "CH-08",
+      "letter": "C",
+      "name": "Safety Core Line",
+      "domain": "Core",
+      "theme": "protective cores that learn to trust",
+      "items": [
+        {
+          "id": "ITM-08-C1",
+          "tier": 1,
+          "name": "Quiet Cell"
+        },
+        {
+          "id": "ITM-08-C2",
+          "tier": 2,
+          "name": "Flicker Fuse"
+        },
+        {
+          "id": "ITM-08-C3",
+          "tier": 3,
+          "name": "Care Chip"
+        },
+        {
+          "id": "ITM-08-C4",
+          "tier": 4,
+          "name": "Guard Core"
+        },
+        {
+          "id": "ITM-08-C5",
+          "tier": 5,
+          "name": "Shelter Core"
+        },
+        {
+          "id": "ITM-08-C6",
+          "tier": 6,
+          "name": "Bumper's Big Heart"
+        }
+      ]
+    },
+    {
+      "id": "CHN-09-A",
+      "chapter": "CH-09",
+      "letter": "A",
+      "name": "Lifter Frame Line",
+      "domain": "Frame",
+      "theme": "lifter frames growing into Lift's tall body",
+      "items": [
+        {
+          "id": "ITM-09-A1",
+          "tier": 1,
+          "name": "Loose Jack"
+        },
+        {
+          "id": "ITM-09-A2",
+          "tier": 2,
+          "name": "Steel Plate"
+        },
+        {
+          "id": "ITM-09-A3",
+          "tier": 3,
+          "name": "Lifter Torso"
+        },
+        {
+          "id": "ITM-09-A4",
+          "tier": 4,
+          "name": "Counterweight Frame"
+        },
+        {
+          "id": "ITM-09-A5",
+          "tier": 5,
+          "name": "Tower Frame"
+        },
+        {
+          "id": "ITM-09-A6",
+          "tier": 6,
+          "name": "Lift's Frame"
+        }
+      ]
+    },
+    {
+      "id": "CHN-09-B",
+      "chapter": "CH-09",
+      "letter": "B",
+      "name": "Jack Parts Line",
+      "domain": "Parts",
+      "theme": "lifting hardware from a bent lever to Lift's jack arm",
+      "items": [
+        {
+          "id": "ITM-09-B1",
+          "tier": 1,
+          "name": "Bent Lever"
+        },
+        {
+          "id": "ITM-09-B2",
+          "tier": 2,
+          "name": "Ratchet Paw"
+        },
+        {
+          "id": "ITM-09-B3",
+          "tier": 3,
+          "name": "Chain Link"
+        },
+        {
+          "id": "ITM-09-B4",
+          "tier": 4,
+          "name": "Jack Arm"
+        },
+        {
+          "id": "ITM-09-B5",
+          "tier": 5,
+          "name": "Hoist Rail"
+        },
+        {
+          "id": "ITM-09-B6",
+          "tier": 6,
+          "name": "Lift's Jack Arm"
+        }
+      ]
+    },
+    {
+      "id": "CHN-09-C",
+      "chapter": "CH-09",
+      "letter": "C",
+      "name": "Rise Core Line",
+      "domain": "Core",
+      "theme": "lifting cores that learn to trust their grip",
+      "items": [
+        {
+          "id": "ITM-09-C1",
+          "tier": 1,
+          "name": "Sunk Cell"
+        },
+        {
+          "id": "ITM-09-C2",
+          "tier": 2,
+          "name": "Lift Chip"
+        },
+        {
+          "id": "ITM-09-C3",
+          "tier": 3,
+          "name": "Balance Core"
+        },
+        {
+          "id": "ITM-09-C4",
+          "tier": 4,
+          "name": "Spring Core"
+        },
+        {
+          "id": "ITM-09-C5",
+          "tier": 5,
+          "name": "Tower Core"
+        },
+        {
+          "id": "ITM-09-C6",
+          "tier": 6,
+          "name": "Lift's Steady Core"
+        }
+      ]
+    },
+    {
+      "id": "CHN-10-A",
+      "chapter": "CH-10",
+      "letter": "A",
+      "name": "Original Frame Line",
+      "domain": "Frame",
+      "theme": "Rivet's original body, from first bolt to whole frame",
+      "items": [
+        {
+          "id": "ITM-10-A1",
+          "tier": 1,
+          "name": "First Bolt"
+        },
+        {
+          "id": "ITM-10-A2",
+          "tier": 2,
+          "name": "Original Plate"
+        },
+        {
+          "id": "ITM-10-A3",
+          "tier": 3,
+          "name": "Rivet's First Frame"
+        },
+        {
+          "id": "ITM-10-A4",
+          "tier": 4,
+          "name": "Rivet's First Body"
+        },
+        {
+          "id": "ITM-10-A5",
+          "tier": 5,
+          "name": "Heart Frame"
+        },
+        {
+          "id": "ITM-10-A6",
+          "tier": 6,
+          "name": "Rivet's Whole Frame"
+        }
+      ]
+    },
+    {
+      "id": "CHN-10-B",
+      "chapter": "CH-10",
+      "letter": "B",
+      "name": "Original Parts Line",
+      "domain": "Parts",
+      "theme": "Rivet's original tools and magnetic hand",
+      "items": [
+        {
+          "id": "ITM-10-B1",
+          "tier": 1,
+          "name": "First Wire"
+        },
+        {
+          "id": "ITM-10-B2",
+          "tier": 2,
+          "name": "Original Lens"
+        },
+        {
+          "id": "ITM-10-B3",
+          "tier": 3,
+          "name": "Magnetic Hand"
+        },
+        {
+          "id": "ITM-10-B4",
+          "tier": 4,
+          "name": "Rivet's First Tools"
+        },
+        {
+          "id": "ITM-10-B5",
+          "tier": 5,
+          "name": "Memory Magnet"
+        },
+        {
+          "id": "ITM-10-B6",
+          "tier": 6,
+          "name": "Rivet's Whole Arm"
+        }
+      ]
+    },
+    {
+      "id": "CHN-10-C",
+      "chapter": "CH-10",
+      "letter": "C",
+      "name": "Original Core Line",
+      "domain": "Core",
+      "theme": "Rivet's original memory core and the truth inside it",
+      "items": [
+        {
+          "id": "ITM-10-C1",
+          "tier": 1,
+          "name": "Blank Core"
+        },
+        {
+          "id": "ITM-10-C2",
+          "tier": 2,
+          "name": "First Question"
+        },
+        {
+          "id": "ITM-10-C3",
+          "tier": 3,
+          "name": "Hidden Memory"
+        },
+        {
+          "id": "ITM-10-C4",
+          "tier": 4,
+          "name": "Rivet's True Core"
+        },
+        {
+          "id": "ITM-10-C5",
+          "tier": 5,
+          "name": "Open Core"
+        },
+        {
+          "id": "ITM-10-C6",
+          "tier": 6,
+          "name": "Rivet's Whole Core"
+        }
+      ]
+    }
+  ],
+  "rooms": [
+    {
+      "id": "STA-01",
+      "name": "Memory Alcove",
+      "tiers": [
+        {
+          "tier": 1,
+          "cost": 4,
+          "after": "CH-01",
+          "effect": "Memory Screen: replay any seen Memory Fragment",
+          "art": "a neat alcove with a small curved memory screen, a stool made from a cable spool and a warm lamp"
+        },
+        {
+          "tier": 2,
+          "cost": 6,
+          "after": "CH-03",
+          "effect": "Scrap Journal: Rivet's notes for each restored zone",
+          "art": "the alcove with a scrap journal shelf, pinned notes and a glowing memory screen"
+        },
+        {
+          "tier": 3,
+          "cost": 10,
+          "after": "CH-05",
+          "effect": "Ending Selector: replay either ending from Archives after first completion",
+          "art": "a glowing memory alcove with two warm replay reels and drifting golden motes"
+        }
+      ]
+    },
+    {
+      "id": "STA-02",
+      "name": "Parts Bin",
+      "tiers": [
+        {
+          "tier": 1,
+          "cost": 6,
+          "after": "CH-02",
+          "effect": "Parts Tray +1 slot (4 total)",
+          "art": "a tidy parts corner with labelled bins, a clear tray shelf and one polished rack"
+        },
+        {
+          "tier": 2,
+          "cost": 10,
+          "after": "CH-05",
+          "effect": "Parts Tray +1 slot (5 total)",
+          "art": "a bright parts bin with two clear tray shelves, sorted gears and coil racks"
+        },
+        {
+          "tier": 3,
+          "cost": 14,
+          "after": "CH-07",
+          "effect": "Parts Tray +1 slot (6 total)",
+          "art": "a beloved parts library with three clear tray shelves, a rolling ladder and warm task lamps"
+        }
+      ]
+    },
+    {
+      "id": "STA-03",
+      "name": "Repair Bay",
+      "tiers": [
+        {
+          "tier": 1,
+          "cost": 8,
+          "after": "CH-04",
+          "effect": "Blueprint Codex: full tier names and traits visible for every chain",
+          "art": "a clean repair bay with a small lift, a blueprint board and a tidy tool wall"
+        },
+        {
+          "tier": 2,
+          "cost": 14,
+          "after": "CH-06",
+          "effect": "Robot Portraits: show portrait emotions during dialogue",
+          "art": "a cozy repair bay with robot portrait frames, soft work lamps and spare arms on racks"
+        },
+        {
+          "tier": 3,
+          "cost": 20,
+          "after": "CH-08",
+          "effect": "Robot Gallery: inspect every assembled robot card",
+          "art": "a glowing repair bay with a display shelf of friendly robot figurines, string lights and a proud workbench"
+        }
+      ]
+    },
+    {
+      "id": "STA-04",
+      "name": "Control Room",
+      "tiers": [
+        {
+          "tier": 1,
+          "cost": 10,
+          "after": "CH-03",
+          "effect": "Echo Hint upgrade: Echo Hint also highlights the next useful merge pair",
+          "art": "a compact control room with a small monitor wall, one glowing console and a swivel stool"
+        },
+        {
+          "tier": 2,
+          "cost": 18,
+          "after": "CH-07",
+          "effect": "Bench Tidy: one free chain-sort at the start of each chapter",
+          "art": "a busy control room with sorted diagnostic screens, a tidy cable rack and a curved desk"
+        },
+        {
+          "tier": 3,
+          "cost": 24,
+          "after": "CH-09",
+          "effect": "Wing Select: jump to any completed factory zone from the Workshop",
+          "art": "a master control room with a glowing map of all five factory wings and warm status lights"
+        }
+      ]
+    },
+    {
+      "id": "STA-05",
+      "name": "Test Floor",
+      "tiers": [
+        {
+          "tier": 1,
+          "cost": 10,
+          "after": "CH-06",
+          "effect": "Free Roam: replay a finished factory zone without Build Orders or rewards",
+          "art": "a cleared test floor with fresh floor markings, a neat ramp and a line of practice cones"
+        },
+        {
+          "tier": 2,
+          "cost": 18,
+          "after": "CH-08",
+          "effect": "Rivet Notes: optional narration notes on completed chapters",
+          "art": "a working test floor with a small conveyor loop, soft work lights and a bench of spare parts"
+        },
+        {
+          "tier": 3,
+          "cost": 24,
+          "after": "CH-09",
+          "effect": "Factory Gallery: view unlocked concept boards",
+          "art": "a beloved test floor with a miniature factory diorama, a little crane and glowing warm lamps"
+        }
+      ]
+    }
+  ],
+  "keepsakes": [
+    {
+      "id": "KEEP-01",
+      "name": "Rivet's First Bolt",
+      "cost": 6,
+      "after_room": "STA-01",
+      "vignette": "A tiny over-polished bolt Rivet tightened on its very first repair."
+    },
+    {
+      "id": "KEEP-02",
+      "name": "Patch's Wobbly Nail",
+      "cost": 6,
+      "after_room": "STA-02",
+      "vignette": "A slightly bent nail from Patch's first crooked, perfect catwalk."
+    },
+    {
+      "id": "KEEP-03",
+      "name": "Skylark's Wing-Nut",
+      "cost": 6,
+      "after_room": "STA-03",
+      "vignette": "A spare wing-nut Skylark keeps for luck and squeezes whenever it looks down."
+    },
+    {
+      "id": "KEEP-04",
+      "name": "Hum's Tuning Fork",
+      "cost": 6,
+      "after_room": "STA-04",
+      "vignette": "A little brass fork that still rings with the first note Hum ever remembered."
+    },
+    {
+      "id": "KEEP-05",
+      "name": "Bumper's Soft Rag",
+      "cost": 6,
+      "after_room": "STA-05",
+      "vignette": "A clean rag Bumper uses to polish friends' scratched paint when they feel low."
+    }
+  ]
+}
